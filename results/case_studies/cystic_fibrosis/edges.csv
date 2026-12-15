@@ -1,0 +1,625 @@
+variation_id,name,gene_symbol,condition_name,clnsig,review_status,consequence,label,latest_clnsig,gnn_rgcn,gnn_rgcn_set,gnn_verdict
+7106,NM_000492.3(CFTR):c.1519_1521delATC,CFTR,Cystic fibrosis,Pathogenic,practice guideline,other,stable_pathogenic,Pathogenic,3.5108051,plp,keep
+7107,NM_000492.3(CFTR):c.1477C>T (p.Gln493Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7110,NM_000492.3(CFTR):c.1040G>C (p.Arg347Pro),CFTR,Cystic fibrosis,Pathogenic,practice guideline,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+7112,NM_000492.3(CFTR):c.1585-1G>A,CFTR,Cystic fibrosis,Pathogenic,practice guideline,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+7113,NM_000492.3(CFTR):c.1679G>C (p.Arg560Thr),CFTR,Cystic fibrosis,Pathogenic,practice guideline,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+7114,NM_000492.3(CFTR):c.1687T>A (p.Tyr563Asn),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+7117,NM_000492.3(CFTR):c.1646G>T (p.Ser549Ile),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+7119,NM_000492.3(CFTR):c.1721C>A (p.Pro574His),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+7123,NM_000492.3(CFTR):c.1675G>A (p.Ala559Thr),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+7124,NM_000492.3(CFTR):c.3659delC,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+7125,NM_000492.3(CFTR):c.3764C>A (p.Ser1255Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+7127,NM_000492.3(CFTR):c.2538G>A (p.Trp846Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+7128,NM_000492.3(CFTR):c.2738A>G (p.Tyr913Cys),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.5123549,plp,keep
+7132,NM_000492.3(CFTR):c.1373G>T (p.Gly458Val),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.8346217,plp,keep
+7133,NM_000492.3(CFTR):c.3947G>A (p.Trp1316Ter),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+7134,NM_000492.3(CFTR):c.1021_1022dupTC,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+7135,NM_000492.3(CFTR):c.1081del (p.Trp361fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+7136,NM_000492.3(CFTR):c.3909C>G (p.Asn1303Lys),CFTR,Cystic fibrosis,Pathogenic,practice guideline,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7137,NM_000492.3(CFTR):c.3484C>T (p.Arg1162Ter),CFTR,Cystic fibrosis,Pathogenic,practice guideline,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7138,NM_000492.3(CFTR):c.3717+4A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.25027052,empty,needs_review
+7140,NM_000492.3(CFTR):c.1545_1546delTA,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+7141,NM_000492.3(CFTR):c.2551C>T (p.Arg851Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7143,NM_000492.3(CFTR):c.254G>A (p.Gly85Glu),CFTR,Cystic fibrosis,Pathogenic,practice guideline,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+7145,NM_000492.3(CFTR):c.723_743+1del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+7146,NM_000492.3(CFTR):c.424del (p.Ile142fs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+7147,NM_000492.3(CFTR):c.429del (p.Phe143fs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+7149,NM_000492.3(CFTR):c.2737_2738insG (p.Tyr913Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.405174,plp,keep
+7150,NM_000492.3(CFTR):c.1558G>T (p.Val520Phe),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7151,NM_000492.3(CFTR):c.1572C>A (p.Cys524Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7153,NM_000492.3(CFTR):c.933C>G (p.Phe311Leu),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7154,NM_000492.3(CFTR):c.1093_1094delCT,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+7156,NM_000492.3(CFTR):c.1679G>A (p.Arg560Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+7157,NM_000492.3(CFTR):c.2479G>T (p.Glu827Ter),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+7158,NM_000492.3(CFTR):c.3197G>A (p.Arg1066His),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+7160,NM_000492.3(CFTR):c.3873+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+7161,NM_000492.3(CFTR):c.3184_3188dupCTATG (p.Trp1063Cysfs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+7162,NM_000492.3(CFTR):c.3196C>T (p.Arg1066Cys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+7163,NM_000492.3(CFTR):c.948del (p.Phe316fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+7167,NM_000492.3(CFTR):c.3848G>T (p.Arg1283Met),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7168,NM_000492.3(CFTR):c.1766+1G>A,CFTR,Cystic fibrosis,Pathogenic,practice guideline,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+7170,NM_000492.3(CFTR):c.744-14_744-3del,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.7238812,plp,keep
+7171,NM_000492.3(CFTR):c.1040G>T (p.Arg347Leu),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,downgraded,Conflicting classifications of pathogenicity,4.6314073,plp,keep
+7173,NM_000492.3(CFTR):c.1601C>A (p.Ala534Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+7174,NM_000492.3(CFTR):c.2146A>T (p.Lys716Ter),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+7175,NM_000492.3(CFTR):c.2490+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+7176,NM_000492.3(CFTR):c.3712C>T (p.Gln1238Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.9074025,plp,keep
+7177,NM_000492.3(CFTR):c.3718-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+7178,NM_000492.3(CFTR):c.3767dupC (p.Leu1258Phefs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+7179,NM_000492.3(CFTR):c.171G>A (p.Trp57Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7180,NM_000492.3(CFTR):c.3937C>T (p.Gln1313Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+7181,NM_000492.3(CFTR):c.274G>A (p.Glu92Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+7183,NM_000492.3(CFTR):c.271G>A (p.Gly91Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+7184,NM_000492.3(CFTR):c.3857T>C (p.Phe1286Ser),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,4.6314073,plp,keep
+7185,NM_000492.3(CFTR):c.2175dup (p.Glu726Argfs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+7186,NM_000492.3(CFTR):c.274G>T (p.Glu92Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+7187,NM_000492.3(CFTR):c.1438G>T (p.Gly480Cys),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.7199845,plp,keep
+7188,NM_000492.3(CFTR):c.459_476del (p.Ala155_Ile160del),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,inframe_indel,stable_pathogenic,Pathogenic,3.09705,plp,keep
+7191,"CFTR, GLN524HIS",CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,3.0840602,plp,keep
+7193,NM_000492.3(CFTR):c.1013C>T (p.Thr338Ile),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7197,NM_000492.3(CFTR):c.326A>G (p.Tyr109Cys),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.8346217,plp,keep
+7199,NM_000492.3(CFTR):c.273+4A>G,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,intronic,downgraded,Uncertain significance,0.15205987,empty,needs_review
+7201,NM_000492.3(CFTR):c.1654C>T (p.Gln552Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+7202,NM_000492.3(CFTR):c.1943A>T (p.Asp648Val),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+7203,NM_000492.3(CFTR):c.2128A>T (p.Lys710Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+7204,NM_000492.3(CFTR):c.2668C>T (p.Gln890Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+7206,NM_000492.3(CFTR):c.805_806delAT,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.189837,plp,keep
+7207,NM_000492.3(CFTR):c.2845C>T (p.His949Tyr),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,4.6314073,plp,keep
+7208,NM_000492.3(CFTR):c.3194T>C (p.Leu1065Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+7209,NM_000492.3(CFTR):c.3212A>C (p.Gln1071Pro),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,4.6314073,plp,keep
+7210,NM_000492.3(CFTR):c.3254A>G (p.His1085Arg),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,4.6314073,plp,keep
+7211,NM_000492.3(CFTR):c.3276C>G (p.Tyr1092Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+7212,NM_000492.3(CFTR):c.3611G>A (p.Trp1204Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+7213,NM_000492.3(CFTR):c.1083del (p.Trp361fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+7215,NM_000492.3(CFTR):c.3700A>G (p.Ile1234Val),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+7216,NM_000492.3(CFTR):c.3746G>A (p.Gly1249Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,2.5123549,plp,upgrade
+7218,NM_000492.3(CFTR):c.3907A>C (p.Asn1303His),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+7219,NM_000492.3(CFTR):c.1477_1478del (p.Gln493fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+7220,NM_000492.3(CFTR):c.2291del (p.Arg764fs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+7221,NM_000492.3(CFTR):c.3161del (p.His1054fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+7222,NM_000492.3(CFTR):c.3532_3535dup (p.Thr1179fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+7225,NM_000492.3(CFTR):c.1658G>A (p.Arg553Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+7226,NM_000492.3(CFTR):c.-102=,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,utr5,stable_pathogenic,Pathogenic,0.17344235,empty,needs_review
+7227,NG_016465.3:g.(37526_37529)_(58606_58609),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+7230,NM_000492.3(CFTR):c.3492dup (p.Lys1165Ter),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,9.405174,plp,keep
+7231,NM_000492.3(CFTR):c.3744del (p.Lys1250fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+7232,NM_000492.3(CFTR):c.262_263del (p.Leu88fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+7234,"CFTR, ALA445GLU",CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,4.8414793,plp,keep
+7235,NM_000492.3(CFTR):c.19G>T (p.Glu7Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+7236,NM_000492.3(CFTR):c.860dup (p.Asn287fs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+7240,NM_000492.3(CFTR):c.1682C>A (p.Ala561Glu),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+35817,NM_000492.3(CFTR):c.114C>G (p.Tyr38Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,5.929426,plp,keep
+35822,NM_000492.3(CFTR):c.1397C>G (p.Ser466Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+35823,NM_000492.3(CFTR):c.1400T>C (p.Leu467Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+35828,NM_000492.3(CFTR):c.1585-8G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.9270046,plp,keep
+35829,NM_000492.3(CFTR):c.1673T>C (p.Leu558Ser),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+35831,NM_000492.3(CFTR):c.1692del (p.Asp565fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+35834,NM_000492.3(CFTR):c.1911del (p.Gln637fs),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+35836,NM_000492.3(CFTR):c.2012del (p.Ser670_Leu671insTer),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.805496,plp,keep
+35840,NM_000492.3(CFTR):c.2374C>G (p.Arg792Gly),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+35841,NM_000492.3(CFTR):c.2392C>T (p.Pro798Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+35843,NM_000492.3(CFTR):c.2597G>A (p.Cys866Tyr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+35845,NM_000492.3(CFTR):c.273+10255delC,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,2.9284472,plp,upgrade
+35846,NM_000492.3(CFTR):c.273+3A>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.25027052,empty,needs_review
+35847,NM_000492.3(CFTR):c.2762G>A (p.Gly921Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+35848,NM_000492.3(CFTR):c.2768C>A (p.Ala923Asp),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,2.8346217,plp,keep
+35849,NM_000492.3(CFTR):c.2810dup (p.Val938fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+35854,NM_000492.3(CFTR):c.2909G>A (p.Gly970Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+35855,NM_000492.3(CFTR):c.2932A>T (p.Lys978Ter),CFTR,Cystic fibrosis,Likely pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+35857,NM_000492.3(CFTR):c.2988G>A (p.Gln996=),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,synonymous,stable_pathogenic,Pathogenic,-0.3119412,empty,needs_review
+35858,NM_000492.3(CFTR):c.2989-2A>T,CFTR,Cystic fibrosis,Likely pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,11.830599,plp,keep
+35859,NM_000492.3(CFTR):c.3038C>A (p.Pro1013His),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,downgraded,Conflicting classifications of pathogenicity,4.874043,plp,keep
+35861,NM_000492.3(CFTR):c.3095A>G (p.Tyr1032Cys),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.5123549,plp,keep
+35864,NM_000492.3(CFTR):c.3140-26A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.15205987,empty,needs_review
+35868,NM_000492.3(CFTR):c.3528del (p.Lys1177fs),CFTR,Cystic fibrosis,Pathogenic,practice guideline,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+35870,NM_000492.3(CFTR):c.355A>G (p.Ile119Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+35871,NM_000492.3(CFTR):c.3691del (p.Ser1231fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+35873,NM_000492.3(CFTR):c.370G>C (p.Gly124Arg),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,4.6314073,plp,keep
+35875,NM_000492.3(CFTR):c.3717+5G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.25027052,empty,needs_review
+35877,NM_000492.3(CFTR):c.380_382dup (p.Leu127dup),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",inframe_indel,stable_pathogenic,Likely pathogenic,5.9754453,plp,keep
+35878,NM_000492.3(CFTR):c.3893G>C (p.Gly1298Ala),CFTR,Cystic fibrosis,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+35879,NM_000492.3(CFTR):c.3957_3958insAGGG (p.Asp1320fs),CFTR,Cystic fibrosis,Likely pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Likely pathogenic,4.3178864,plp,keep
+35880,NM_000492.3(CFTR):c.3997G>T (p.Gly1333Trp),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,2.8346217,plp,keep
+35884,NM_000492.3(CFTR):c.4242+2T>C,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,7.038751,plp,keep
+35886,NM_000492.3(CFTR):c.4280T>C (p.Ile1427Thr),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,2.5123549,plp,keep
+35888,NM_000492.3(CFTR):c.743+4G>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.85775375,plp,upgrade
+35890,NM_000492.3(CFTR):c.825C>G (p.Tyr275Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+35891,NM_000492.3(CFTR):c.846A>T (p.Glu282Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+35895,NM_000492.3(CFTR):c.997C>T (p.Leu333Phe),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,downgraded,Uncertain significance,2.5123549,plp,keep
+38480,NM_000492.3(CFTR):c.3067_3072del (p.Ile1023_Val1024del),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",inframe_indel,stable_pathogenic,Pathogenic,6.457969,plp,keep
+38493,NM_000492.3(CFTR):c.2052delA,CFTR,Cystic fibrosis,Pathogenic,practice guideline,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+38494,NM_000492.3(CFTR):c.579+1G>T,CFTR,Cystic fibrosis,Pathogenic,practice guideline,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+38726,NM_000492.3(CFTR):c.3773dupT (p.Leu1258Phefs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+38735,NM_000492.3(CFTR):c.1923_1931delinsA (p.Ser641fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+38833,NM_000492.3(CFTR):c.366T>A (p.Tyr122Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+39516,NM_000492.3(CFTR):c.3302T>A (p.Met1101Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,start_lost,stable_pathogenic,Pathogenic,6.395162,plp,keep
+48672,NM_000492.3(CFTR):c.223C>T (p.Arg75Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+48674,NM_000492.3(CFTR):c.3587C>G (p.Ser1196Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+48681,NM_000492.3(CFTR):c.1680-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+48684,NM_000492.3(CFTR):c.313del (p.Ile105fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+48685,NM_000492.3(CFTR):c.1766+5G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.85775375,plp,keep
+48700,NM_000492.3(CFTR):c.803del (p.Asn268fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+48704,NM_000492.3(CFTR):c.935_937delTCT (p.Phe312del),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",inframe_indel,stable_pathogenic,Pathogenic/Likely pathogenic,3.09705,plp,keep
+51033,NM_000492.3(CFTR):c.2989-977_3367+248del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,1.4220291,plp,keep
+53158,NM_000492.3(CFTR):c.-9_14del (p.Met1fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53160,NM_000492.3(CFTR):c.1001G>T (p.Arg334Leu),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53161,NM_000492.3(CFTR):c.1006_1007insG (p.Ile336fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53162,NM_000492.3(CFTR):c.1007T>A (p.Ile336Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53164,NM_000492.3(CFTR):c.100_117del (p.Leu34_Gln39del),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",inframe_indel,stable_pathogenic,Pathogenic/Likely pathogenic,5.9754453,plp,keep
+53167,NM_000492.3(CFTR):c.1021T>C (p.Ser341Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53170,NM_000492.3(CFTR):c.1029del (p.Phe342_Cys343insTer),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.805496,plp,keep
+53171,NM_000492.3(CFTR):c.1037T>C (p.Leu346Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53190,NM_000492.3(CFTR):c.1116+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+53196,NM_000492.3(CFTR):c.1125A>C (p.Leu375Phe),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.6314073,plp,upgrade
+53200,NM_000492.3(CFTR):c.1135G>T (p.Glu379Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53201,NM_000492.3(CFTR):c.1148T>C (p.Leu383Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+53204,NM_000492.3(CFTR):c.115C>T (p.Gln39Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53211,NM_000492.3(CFTR):c.11C>A (p.Ser4Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53212,NM_000492.3(CFTR):c.1202G>A (p.Trp401Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53213,NM_000492.3(CFTR):c.1203G>A (p.Trp401Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+53214,NM_000492.3(CFTR):c.1209+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+53222,NM_000492.3(CFTR):c.1240C>T (p.Gln414Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53225,NM_000492.3(CFTR):c.1301_1307del (p.Ser434fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53226,NM_000492.3(CFTR):c.1315C>T (p.Pro439Ser),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,downgraded,Conflicting classifications of pathogenicity,2.7199845,plp,keep
+53231,NM_000492.3(CFTR):c.1330_1331delAT,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",other,stable_pathogenic,Pathogenic,5.189837,plp,keep
+53233,NM_000492.3(CFTR):c.1340del (p.Lys447fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53237,NM_000492.3(CFTR):c.1373del (p.Gly458fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53238,NM_000492.3(CFTR):c.137C>A (p.Ala46Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53242,NM_000492.3(CFTR):c.1393-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+53243,NM_000492.3(CFTR):c.1393-2A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,11.830599,plp,keep
+53244,NM_000492.3(CFTR):c.1397C>A (p.Ser466Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53250,NM_000492.3(CFTR):c.1409_1418del (p.Val470fs),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53251,NM_000492.3(CFTR):c.1418del (p.Gly473fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53259,NM_000492.3(CFTR):c.1466C>A (p.Ser489Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53262,NM_000492.3(CFTR):c.1478A>C (p.Gln493Pro),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53265,NM_000492.3(CFTR):c.1487G>A (p.Trp496Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53266,NM_000492.3(CFTR):c.148T>C (p.Ser50Pro),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,4.6314073,plp,keep
+53270,NM_000492.3(CFTR):c.1501A>G (p.Thr501Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.874043,plp,upgrade
+53271,NM_000492.3(CFTR):c.1505T>A (p.Ile502Asn),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,downgraded,Conflicting classifications of pathogenicity,2.5123549,plp,keep
+53272,NM_000492.3(CFTR):c.1505T>C (p.Ile502Thr),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53280,NM_000492.3(CFTR):c.1538A>G (p.Asp513Gly),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53282,NM_000492.3(CFTR):c.1573C>T (p.Gln525Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53284,NM_000492.3(CFTR):c.1584+18672A>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,upgraded,Pathogenic/Likely pathogenic,0.25027052,empty,needs_review
+53285,NM_000492.3(CFTR):c.1584+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53289,NM_000492.3(CFTR):c.1584G>T (p.Glu528Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+53290,NM_000492.3(CFTR):c.1585-2A>G,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,11.830599,plp,keep
+53303,NM_000492.3(CFTR):c.164+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+53304,NM_000492.3(CFTR):c.164+1G>C,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+53305,NM_000492.3(CFTR):c.164+1G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,11.830599,plp,keep
+53306,NM_000492.3(CFTR):c.164+2T>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53308,NM_000492.3(CFTR):c.164+4dup,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,2.9284472,plp,keep
+53312,NM_000492.3(CFTR):c.1648G>T (p.Gly550Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53314,NM_000492.3(CFTR):c.165-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+53317,NM_000492.3(CFTR):c.165-3C>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,downgraded,Uncertain significance,0.15205987,empty,needs_review
+53319,NM_000492.3(CFTR):c.1650del (p.Gly551fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53326,NM_000492.3(CFTR):c.1670del (p.Ser557fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53331,NM_000492.3(CFTR):c.1680-877G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.85775375,plp,keep
+53335,NM_000492.3(CFTR):c.1679+1G>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+53339,NM_000492.3(CFTR):c.1680A>C (p.Arg560Ser),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53342,NM_000492.3(CFTR):c.1687T>G (p.Tyr563Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53347,NM_000492.3(CFTR):c.169T>G (p.Trp57Gly),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53348,NM_000492.3(CFTR):c.1703T>A (p.Leu568Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53349,NM_000492.3(CFTR):c.1703del (p.Leu568fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53352,NM_000492.3(CFTR):c.1705T>G (p.Tyr569Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53353,NM_000492.3(CFTR):c.1706A>G (p.Tyr569Cys),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53355,NM_000492.3(CFTR):c.170G>A (p.Trp57Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53373,NM_000492.3(CFTR):c.174_177del (p.Asp58fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53374,NM_000492.3(CFTR):c.1753G>T (p.Glu585Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53376,NM_000492.3(CFTR):c.1766+1G>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+53377,NM_000492.3(CFTR):c.1766+1G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+53379,NM_000492.3(CFTR):c.1766+3A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.85775375,plp,keep
+53386,NM_000492.3(CFTR):c.178G>A (p.Glu60Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53388,NM_000492.3(CFTR):c.1792_1798del (p.Lys598fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53396,NM_000492.3(CFTR):c.1820_1903del (p.Met607_Gln634del),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",inframe_indel,stable_pathogenic,Pathogenic,4.319295,plp,keep
+53398,NM_000492.3(CFTR):c.1826A>G (p.His609Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53401,NM_000492.3(CFTR):c.1837G>A (p.Ala613Thr),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53404,NM_000492.3(CFTR):c.1853T>C (p.Ile618Thr),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.7199845,plp,keep
+53408,NM_000492.3(CFTR):c.1882G>A (p.Gly628Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53409,NM_000492.3(CFTR):c.1882G>C (p.Gly628Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53417,NM_000492.3(CFTR):c.1973_1985delinsAGAAA (p.Arg658fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53421,NM_000492.3(CFTR):c.1986_1989del (p.Thr663fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53422,NM_000492.3(CFTR):c.1990G>T (p.Glu664Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53423,NM_000492.3(CFTR):c.1A>G (p.Met1Val),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,start_lost,stable_pathogenic,Pathogenic,6.8606367,plp,keep
+53427,NM_000492.3(CFTR):c.2017G>T (p.Gly673Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53434,NM_000492.3(CFTR):c.2053C>T (p.Gln685Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53437,NM_000492.3(CFTR):c.2083dup (p.Glu695fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53438,NM_000492.3(CFTR):c.2087A>G (p.Lys696Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53440,NM_000492.3(CFTR):c.2125C>T (p.Arg709Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53442,NM_000492.3(CFTR):c.2143C>T (p.Gln715Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53445,NM_000492.3(CFTR):c.2158C>T (p.Gln720Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53451,NM_000492.3(CFTR):c.2195T>G (p.Leu732Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53455,NM_000492.3(CFTR):c.2215del (p.Val739fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53471,NM_000492.3(CFTR):c.2290C>T (p.Arg764Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53475,NM_000492.3(CFTR):c.233dupT (p.Trp79Leufs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53480,NM_000492.3(CFTR):c.2353C>T (p.Arg785Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53483,NM_000492.3(CFTR):c.2374C>T (p.Arg792Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53492,NM_000492.3(CFTR):c.2464G>T (p.Glu822Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53495,NM_000492.3(CFTR):c.2476G>A (p.Glu826Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+53501,NM_000492.3(CFTR):c.2491G>T (p.Glu831Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53508,NM_000492.3(CFTR):c.2537G>A (p.Trp846Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53509,NM_000492.3(CFTR):c.2547C>A (p.Tyr849Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53510,NM_000492.3(CFTR):c.254G>T (p.Gly85Val),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53511,NM_000492.3(CFTR):c.2552G>T (p.Arg851Leu),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,downgraded,Conflicting classifications of pathogenicity,2.5123549,plp,keep
+53513,NM_000492.3(CFTR):c.2563G>A (p.Val855Ile),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+53515,NM_000492.3(CFTR):c.2583del (p.Phe861fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53516,NM_000492.3(CFTR):c.2589_2599del (p.Ile864fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53525,NM_000492.3(CFTR):c.2619+3A>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.9270046,plp,upgrade
+53532,NM_000492.3(CFTR):c.263T>A (p.Leu88Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53534,NM_000492.3(CFTR):c.263T>G (p.Leu88Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+53535,NM_000492.3(CFTR):c.2645G>A (p.Trp882Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53549,NM_000492.3(CFTR):c.273+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53550,NM_000492.3(CFTR):c.2735C>A (p.Ser912Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53552,NM_000492.3(CFTR):c.2739T>A (p.Tyr913Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53556,NM_000492.3(CFTR):c.274-2A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+53560,NM_000492.3(CFTR):c.2756A>G (p.Tyr919Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53563,NM_000492.3(CFTR):c.2763_2764dup (p.Val922fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53565,NM_000492.3(CFTR):c.2770G>A (p.Asp924Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53568,NM_000492.3(CFTR):c.2780T>C (p.Leu927Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53574,NM_000492.3(CFTR):c.2825del (p.Ile942fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53581,NM_000492.3(CFTR):c.2859_2890del (p.Leu953fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53583,NM_000492.3(CFTR):c.2875del (p.Ala959fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53584,NM_000492.3(CFTR):c.2876C>T (p.Ala959Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+53587,NM_000492.3(CFTR):c.2896del (p.Thr966fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53590,NM_000492.3(CFTR):c.2908G>C (p.Gly970Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53592,NM_000492.3(CFTR):c.2909-15T>G,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",intronic,downgraded,Conflicting classifications of pathogenicity,0.9270046,plp,keep
+53600,NM_000492.3(CFTR):c.292C>T (p.Gln98Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53603,NM_000492.3(CFTR):c.2936A>T (p.Asp979Val),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53610,NM_000492.3(CFTR):c.296C>T (p.Pro99Leu),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53612,NM_000492.3(CFTR):c.2981T>G (p.Phe994Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+53613,NM_000492.3(CFTR):c.2989-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+53614,NM_000492.3(CFTR):c.2989-2A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53616,NM_000492.3(CFTR):c.2989_3139del151,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+53623,NM_000492.3(CFTR):c.3002_3003delTG,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,7.5650525,plp,keep
+53626,NM_000492.3(CFTR):c.3014T>G (p.Ile1005Arg),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,2.5123549,plp,keep
+53627,NM_000492.3(CFTR):c.3017C>A (p.Ala1006Glu),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53629,NM_000492.3(CFTR):c.3022del (p.Val1008fs),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53630,NM_000492.3(CFTR):c.3023T>A (p.Val1008Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+53631,NM_000492.3(CFTR):c.3025G>A (p.Ala1009Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53635,NM_000492.3(CFTR):c.3039dup (p.Tyr1014fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53636,NM_000492.3(CFTR):c.3039del (p.Tyr1014fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53637,NM_000492.3(CFTR):c.303dup (p.Leu102fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53652,NM_000492.3(CFTR):c.3107C>A (p.Thr1036Asn),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53653,NM_000492.3(CFTR):c.310del (p.Arg104fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53654,NM_000492.3(CFTR):c.3124C>T (p.Gln1042Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53660,NM_000492.3(CFTR):c.3139_3139+1del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.9620595,plp,keep
+53667,NM_000492.3(CFTR):c.3160C>G (p.His1054Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53668,NM_000492.3(CFTR):c.3169A>G (p.Thr1057Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53672,NM_000492.3(CFTR):c.3181G>C (p.Gly1061Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53677,NM_000492.3(CFTR):c.3196C>A (p.Arg1066Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Likely pathogenic,4.6314073,plp,upgrade
+53690,NM_000492.3(CFTR):c.3230T>C (p.Leu1077Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53696,NM_000492.3(CFTR):c.325_327delinsG (p.Tyr109fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53702,NM_000492.3(CFTR):c.327T>A (p.Tyr109Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,5.929426,plp,keep
+53703,NM_000492.4(CFTR):c.3281_3367+268delinsTGTTAA,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",other,stable_pathogenic,Pathogenic,3.5108051,plp,keep
+53707,NM_000492.3(CFTR):c.3292T>C (p.Trp1098Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53708,NM_000492.3(CFTR):c.3293G>A (p.Trp1098Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53709,NM_000492.3(CFTR):c.3294G>C (p.Trp1098Cys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53711,NM_000492.3(CFTR):c.3299A>C (p.Gln1100Pro),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",missense,stable_pathogenic,Pathogenic/Likely pathogenic,4.874043,plp,keep
+53712,NM_000492.3(CFTR):c.3302T>G (p.Met1101Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,start_lost,stable_pathogenic,Pathogenic,6.395162,plp,keep
+53713,NM_000492.3(CFTR):c.3304A>T (p.Arg1102Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53715,NM_000492.3(CFTR):c.3310G>T (p.Glu1104Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53722,NM_000492.3(CFTR):c.3353C>T (p.Ser1118Phe),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53725,NM_000492.3(CFTR):c.3367+6A>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.85775375,plp,upgrade
+53735,NM_000492.3(CFTR):c.3410T>G (p.Met1137Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",start_lost,upgraded,Pathogenic/Likely pathogenic,2.965981,plp,upgrade
+53741,NM_000492.3(CFTR):c.3435G>A (p.Trp1145Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53754,NM_000492.3(CFTR):c.346G>A (p.Glu116Lys),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53756,NM_000492.3(CFTR):c.3475T>C (p.Ser1159Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53757,NM_000492.3(CFTR):c.3476C>T (p.Ser1159Phe),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53759,NM_000492.3(CFTR):c.3486_3487del (p.Val1163fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53762,NM_000492.3(CFTR):c.349C>G (p.Arg117Gly),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,upgraded,Pathogenic/Likely pathogenic,4.6314073,plp,upgrade
+53765,NM_000492.3(CFTR):c.350G>T (p.Arg117Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.874043,plp,upgrade
+53766,NM_000492.3(CFTR):c.3529A>T (p.Lys1177Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Likely pathogenic,5.929426,plp,keep
+53767,NM_000492.3(CFTR):c.3530del (p.Lys1177fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.8341136,plp,keep
+53777,NM_000492.3(CFTR):c.3605del (p.Asp1202fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53778,NM_000492.3(CFTR):c.3607A>G (p.Ile1203Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53779,NM_000492.3(CFTR):c.3612G>A (p.Trp1204Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53781,NM_000492.3(CFTR):c.3617C>G (p.Ser1206Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53787,NM_000492.3(CFTR):c.3680T>C (p.Leu1227Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53791,NM_000492.3(CFTR):c.3717G>A (p.Arg1239=),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,synonymous,stable_pathogenic,Pathogenic,-0.3119412,empty,needs_review
+53793,NM_000492.3(CFTR):c.3718-3T>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.25027052,empty,needs_review
+53795,NM_000492.3(CFTR):c.3719T>G (p.Val1240Gly),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53801,NM_000492.3(CFTR):c.3745G>A (p.Gly1249Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53805,NM_000492.3(CFTR):c.3761T>G (p.Leu1254Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+53806,NM_000492.3(CFTR):c.3764C>T (p.Ser1255Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53812,NM_000492.3(CFTR):c.377G>A (p.Gly126Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53819,NM_000492.3(CFTR):c.3841C>T (p.Gln1281Ter),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+53821,NM_000492.3(CFTR):c.3844T>G (p.Trp1282Gly),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53828,NM_000492.3(CFTR):c.3873+2T>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53832,NM_000492.3(CFTR):c.3874-1G>A,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,9.574562,plp,keep
+53838,NM_000492.3(CFTR):c.3883_3886delATTT,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+53839,NM_000492.3(CFTR):c.3883del (p.Ile1295fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53841,NM_000492.3(CFTR):c.3889dup (p.Ser1297fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53843,NM_000492.3(CFTR):c.3891dup (p.Gly1298fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53845,NM_000492.3(CFTR):c.38C>T (p.Ser13Phe),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53847,NM_000492.3(CFTR):c.3908del (p.Asn1303fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53854,NM_000492.3(CFTR):c.3922G>T (p.Glu1308Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+53857,NM_000492.3(CFTR):c.3935A>G (p.Asp1312Gly),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+53865,NM_000492.3(CFTR):c.3971T>C (p.Leu1324Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+53872,NM_000492.3(CFTR):c.4004T>C (p.Leu1335Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+53874,NM_000492.3(CFTR):c.4015C>T (p.Leu1339Phe),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+53876,NM_000492.3(CFTR):c.4036_4042del (p.Leu1346fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53881,NM_000492.3(CFTR):c.4051A>G (p.Lys1351Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53883,NM_000492.3(CFTR):c.4077_4080delinsAA (p.Val1360fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53886,NM_000492.3(CFTR):c.409_412del (p.Leu137fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53887,NM_000492.3(CFTR):c.409del (p.Leu137fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53891,NM_000492.3(CFTR):c.4111G>T (p.Glu1371Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+53894,NM_000492.3(CFTR):c.4123C>A (p.His1375Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+53895,NM_000492.3(CFTR):c.4124A>C (p.His1375Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.8346217,plp,keep
+53900,NM_000492.3(CFTR):c.4141T>C (p.Tyr1381His),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+53902,NM_000492.3(CFTR):c.4144C>T (p.Gln1382Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+53903,NM_000492.3(CFTR):c.4147dupA (p.Ile1383Asnfs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53905,NM_000492.3(CFTR):c.413_415dup (p.Leu138dup),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,inframe_indel,stable_pathogenic,Pathogenic,6.457969,plp,keep
+53909,NM_000492.3(CFTR):c.416A>G (p.His139Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53913,NM_000492.3(CFTR):c.4190T>A (p.Val1397Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+53921,NM_000492.3(CFTR):c.4202A>G (p.Glu1401Gly),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+53925,NM_000492.3(CFTR):c.4231C>T (p.Gln1411Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53926,NM_000492.3(CFTR):c.4234C>T (p.Gln1412Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+53927,NM_000492.3(CFTR):c.4241T>C (p.Leu1414Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+53929,NM_000492.3(CFTR):c.4242+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+53930,NM_000492.3(CFTR):c.4242+1G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,11.830599,plp,keep
+53933,NM_000492.3(CFTR):c.4251del (p.Glu1418fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+53946,NM_000492.3(CFTR):c.4417G>T (p.Glu1473Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,4.5557303,plp,keep
+53947,NM_000492.3(CFTR):c.4426C>T (p.Gln1476Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,11.932706,plp,keep
+53948,NM_000492.3(CFTR):c.442del (p.Ile148fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53953,NM_000492.3(CFTR):c.451C>A (p.Gln151Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+53955,NM_000492.3(CFTR):c.454A>G (p.Met152Val),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",start_lost,stable_pathogenic,Pathogenic/Likely pathogenic,2.965981,plp,keep
+53965,NM_000492.3(CFTR):c.481T>G (p.Tyr161Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+53969,NM_000492.3(CFTR):c.489+2T>C,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,7.038751,plp,keep
+53976,NM_000492.3(CFTR):c.494T>C (p.Leu165Ser),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+53979,NM_000492.3(CFTR):c.49_50dup (p.Trp19fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+53980,NM_000492.3(CFTR):c.4C>T (p.Gln2Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+53984,NM_000492.3(CFTR):c.50del (p.Phe17fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+53986,NM_000492.3(CFTR):c.523A>G (p.Ile175Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.874043,plp,upgrade
+53988,NM_000492.3(CFTR):c.53+1G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+53991,NM_000492.3(CFTR):c.531del (p.Ile177fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+53993,NM_000492.3(CFTR):c.535C>A (p.Gln179Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+53995,NM_000492.3(CFTR):c.54-13C>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.25027052,empty,needs_review
+53996,NM_000492.3(CFTR):c.543_546del (p.Leu183fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+53998,NM_000492.3(CFTR):c.54_164del111,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+54001,NM_000492.3(CFTR):c.561C>A (p.Asn187Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+54005,NM_000492.3(CFTR):c.575A>G (p.Asp192Gly),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+54010,NM_000492.3(CFTR):c.579+3A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.25027052,empty,needs_review
+54012,NM_000492.3(CFTR):c.579+5G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.9270046,plp,keep
+54014,NM_000492.3(CFTR):c.580-1G>T,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,11.830599,plp,keep
+54022,NM_000492.3(CFTR):c.601G>A (p.Val201Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+54026,NM_000492.3(CFTR):c.613C>T (p.Pro205Ser),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.874043,plp,keep
+54033,NM_000492.3(CFTR):c.647G>A (p.Trp216Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+54034,NM_000492.3(CFTR):c.648G>T (p.Trp216Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+54039,NM_000492.3(CFTR):c.675T>A (p.Cys225Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,5.929426,plp,keep
+54040,NM_000492.3(CFTR):c.680T>G (p.Leu227Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+54041,NM_000492.3(CFTR):c.695T>A (p.Val232Asp),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+54046,NM_000492.3(CFTR):c.715G>A (p.Gly239Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+54051,NM_000492.3(CFTR):c.743+1G>A,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+54059,NM_000492.3(CFTR):c.79G>A (p.Gly27Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.7199845,plp,keep
+54061,NM_000492.3(CFTR):c.79G>T (p.Gly27Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+54062,NM_000492.3(CFTR):c.80G>A (p.Gly27Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Likely pathogenic,2.8346217,plp,upgrade
+54064,NM_000492.3(CFTR):c.828C>A (p.Cys276Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+54067,NM_000492.3(CFTR):c.842T>C (p.Met281Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+54071,NM_000492.3(CFTR):c.861C>G (p.Asn287Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+54072,NM_000492.3(CFTR):c.861_865del (p.Asn287fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+54080,NM_000492.3(CFTR):c.889C>T (p.Arg297Trp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+54081,NM_000492.3(CFTR):c.88C>T (p.Gln30Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+54084,NM_000492.3(CFTR):c.913T>G (p.Phe305Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+54088,NM_000492.3(CFTR):c.940G>C (p.Gly314Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.874043,plp,upgrade
+54097,NM_000492.3(CFTR):c.987del (p.Gly330fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+54098,NM_000492.3(CFTR):c.992T>A (p.Ile331Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+66102,NM_000492.3(CFTR):c.2453del (p.Leu818fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+66104,NM_000492.3(CFTR):c.3964-78_4242+577del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,2.6631746,plp,keep
+179404,NM_000492.3(CFTR):c.4129G>A (p.Asp1377Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+188783,NM_000492.3(CFTR):c.3368-2A>G,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,7.038751,plp,keep
+188958,NM_000492.3(CFTR):c.1327_1330dup (p.Ile444fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+189095,NM_000492.3(CFTR):c.850dup (p.Met284fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+198738,NM_000492.3(CFTR):c.902A>G (p.Tyr301Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+209045,NM_000492.3(CFTR):c.2658-1G>C,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,9.574562,plp,keep
+209046,NM_000492.3(CFTR):c.2424_2425insAT,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,5.189837,plp,keep
+209048,NM_000492.3(CFTR):c.(2988+1_2989-1)_(3468+1_3469-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.9620595,plp,keep
+209050,NM_000492.3(CFTR):c.(3963+1_3964-1)_(*1_?)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+209051,NM_000492.3(CFTR):c.(2619+1_2620-1)_(3367+1_3368-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+209052,NM_000492.3(CFTR):c.(2988+1_2989-1)_(3367+1_3368-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+209053,NM_000492.3(CFTR):c.(743+1_744-1)_(1584+1_1585-1)dup,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,3.5108051,plp,keep
+209055,NM_000492.3(CFTR):c.(2908+1_2909-1)_(3367+1_3368-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+209056,NM_000492.3(CFTR):c.3747del (p.Lys1250fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+209057,NM_000492.3(CFTR):c.3294G>A (p.Trp1098Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,11.932706,plp,keep
+209059,NM_000492.3(CFTR):c.1117-1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,4.4200053,plp,keep
+209060,NM_000492.3(CFTR):c.(?_1)_(53+1_54-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+209061,NM_000492.3(CFTR):c.1365_1366del (p.Val456fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+209062,NM_000492.3(CFTR):c.(273+1_274-1)_(1116+1_1117-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+209063,NM_000492.3(CFTR):c.(273+1_274-1)_(1116+1_1117-1)del(1584+1_1585-1)_(3468+1_3469-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+209064,NM_000492.3(CFTR):c.(1584+1_1585-1)_(1679+1_1680-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+209065,NM_000492.3(CFTR):c.(53+1_54-1)_(489+1_490-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+209067,NM_000492.3(CFTR):c.(1766+1_1767-1)_(2619+1_2620-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+254073,NM_000492.3(CFTR):c.744-?_1584+?dup,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",other,stable_pathogenic,Pathogenic,7.5650525,plp,keep
+281173,NM_000492.3(CFTR):c.1234_1238del (p.Ala412fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+282970,NM_000492.3(CFTR):c.3999del (p.Lys1334fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+283775,NM_000492.3(CFTR):c.3139G>T (p.Gly1047Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+286406,NM_000492.3(CFTR):c.1270G>A (p.Gly424Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+286869,NM_000492.3(CFTR):c.1679+1G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,splice_site,stable_pathogenic,Pathogenic,5.856363,plp,keep
+289873,NM_000492.3(CFTR):c.1430C>A (p.Pro477His),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+358731,NM_000492.3(CFTR):c.1454G>C (p.Ser485Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+358733,NM_000492.3(CFTR):c.2973A>G (p.Ile991Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+358734,NM_000492.3(CFTR):c.3468+6T>A,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.9270046,plp,upgrade
+358738,NM_000492.3(CFTR):c.*144C>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.3822322,blb,keep
+358739,NM_000492.3(CFTR):c.*303G>C,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-0.96059537,blb,keep
+358741,NM_000492.3(CFTR):c.*442C>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-0.96059537,blb,keep
+358742,NM_000492.3(CFTR):c.*684A>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-0.96059537,blb,keep
+358744,NM_000492.3(CFTR):c.*881C>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.3822322,blb,keep
+358745,NM_000492.3(CFTR):c.*1031A>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-0.96059537,blb,keep
+358747,NM_000492.3(CFTR):c.*1249T>C,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.3883915,blb,keep
+358750,NM_000492.3(CFTR):c.*1545C>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.3822322,blb,keep
+370324,NM_000492.3(CFTR):c.4300_4301dupAG,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+371181,NM_000492.3(CFTR):c.2554dup (p.Tyr852fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+371349,NM_000492.3(CFTR):c.4272C>G (p.Tyr1424Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,9.839736,plp,keep
+371527,NM_000492.3(CFTR):c.739_742dup (p.Arg248fs),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,9.760863,plp,keep
+375475,NP_000483.3(CFTR):p.Tyr1092Ter,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.189837,plp,keep
+375610,NP_000483.3:p.Ser549Arg,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+411115,NM_000492.3(CFTR):c.4142A>G (p.Tyr1381Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+411116,NM_000492.3(CFTR):c.372C>T (p.Gly124=),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",synonymous,stable_vus,Uncertain significance,-0.3119412,empty,needs_review
+411117,NM_000492.3(CFTR):c.196A>G (p.Asn66Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+411119,NM_000492.3(CFTR):c.2552G>A (p.Arg851Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+411120,NM_000492.3(CFTR):c.365A>G (p.Tyr122Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+411122,NM_000492.3(CFTR):c.2908+1G>A,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,9.574562,plp,keep
+411123,NM_000492.3(CFTR):c.3256A>T (p.Thr1086Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+411126,NM_000492.3(CFTR):c.1186A>T (p.Asn396Tyr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+411127,NM_000492.3(CFTR):c.4087A>C (p.Lys1363Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+417551,NC_000007.13:g.(?_117144307)_(117149196_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+439071,NM_000492.3(CFTR):c.29G>A (p.Ser10Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+439080,NM_000492.3(CFTR):c.3983T>C (p.Ile1328Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+439478,NM_000492.3(CFTR):c.1437G>C (p.Glu479Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+439480,NM_000492.3(CFTR):c.3650C>T (p.Ala1217Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+455759,,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+455760,NM_000492.3(CFTR):c.1211G>T (p.Gly404Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+455761,NM_000492.3(CFTR):c.1247A>G (p.Asn416Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+455762,NM_000492.3(CFTR):c.1429C>T (p.Pro477Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+455764,NM_000492.3(CFTR):c.1810A>C (p.Thr604Pro),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+455765,NM_000492.3(CFTR):c.2420T>C (p.Ile807Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+455766,NM_000492.3(CFTR):c.2450G>T (p.Gly817Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+455767,NM_000492.3(CFTR):c.2463_2464del (p.Ser821fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+455769,NM_000492.3(CFTR):c.2502T>G (p.Phe834Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+455771,NM_000492.3(CFTR):c.2629T>G (p.Ser877Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+455772,NM_000492.3(CFTR):c.2812G>C (p.Val938Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+455773,NM_000492.3(CFTR):c.2909_2924dup,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",other,stable_pathogenic,Pathogenic/Likely pathogenic,7.5650525,plp,keep
+455774,NM_000492.3(CFTR):c.3062C>T (p.Pro1021Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,2.7199845,plp,upgrade
+455776,NM_000492.3(CFTR):c.3842A>G (p.Gln1281Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+455777,NM_000492.3(CFTR):c.4018G>C (p.Val1340Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+455780,NM_000492.3(CFTR):c.4277C>T (p.Ser1426Phe),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+455781,NM_000492.3(CFTR):c.4340T>A (p.Val1447Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+455783,NM_000492.3(CFTR):c.940G>T (p.Gly314Trp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+455784,NM_000492.3(CFTR):c.944T>C (p.Phe315Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+487375,NM_000492.3(CFTR):c.1647T>A (p.Ser549Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+487376,NM_000492.3(CFTR):c.1211delG,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+487377,NM_000492.3(CFTR):c.2241_2248del (p.Ile748fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+487379,NM_000492.3(CFTR):c.3217dup (p.Tyr1073fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+487380,NM_000492.3(CFTR):c.3468+2dup,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,2.9284472,plp,keep
+487381,NM_000492.3(CFTR):c.3468+5G>A,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,intronic,stable_pathogenic,Pathogenic,0.85775375,plp,keep
+487383,NM_000492.3(CFTR):c.4127_4131del (p.Leu1376fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+487384,NM_000492.3(CFTR):c.470_483del (p.Met156_Phe157insTer),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.405174,plp,keep
+487385,NM_000492.3(CFTR):c.717del (p.Gly239_Leu240insTer),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,7.2006946,plp,keep
+487386,NM_000492.3(CFTR):c.(3468+1_3469-1)_(3963+1_3964-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+487387,NM_000492.3(CFTR):c.(3873+1_3874-1)_(3963+1_3964-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+487388,NM_000492.3(CFTR):c.(164+1_165-1)_(1584_+1_1585-1)del(2619+1_2620-1)_(2988+1_2989-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+487389,NM_000492.3(CFTR):c.(273+1_274-1)_(1679+1_1680-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+487390,NM_000492.3(CFTR):c.3988C>T (p.Gln1330Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,9.839736,plp,keep
+487391,NM_000492.3(CFTR):c.57G>A (p.Trp19Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,4.5557303,plp,keep
+487392,NM_000492.3(CFTR):c.1130dup (p.Gln378fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+487393,NM_000492.3(CFTR):c.1153_1154TA[3] (p.Asn386fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+487396,NM_000492.3(CFTR):c.2601dup (p.Val868fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,12.139579,plp,keep
+487397,NM_000492.3(CFTR):c.2053dup (p.Gln685fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+487399,NM_000492.3(CFTR):c.4197_4198delCT,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,other,stable_pathogenic,Pathogenic,8.9932165,plp,keep
+487400,NM_000492.3(CFTR):c.175dup (p.Arg59fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+487401,NM_000492.3(CFTR):c.3900dup (p.Arg1301Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,7.2006946,plp,keep
+487402,NM_000492.3(CFTR):c.4086dup (p.Lys1363Ter),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,nonsense,stable_pathogenic,Pathogenic,5.805496,plp,keep
+492871,NM_000492.3(CFTR):c.1141A>T (p.Lys381Ter),CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.9074025,plp,keep
+495889,NM_000492.3(CFTR):c.1196C>T (p.Ala399Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+495894,NM_000492.3(CFTR):c.1219G>T (p.Glu407Ter),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,5.929426,plp,keep
+495909,NM_000492.3(CFTR):c.273G>C (p.Gly91=),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",synonymous,stable_pathogenic,Likely pathogenic,-0.8554411,blb,downgrade
+495927,NM_000492.3(CFTR):c.3151A>G (p.Ile1051Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+495928,NM_000492.3(CFTR):c.31G>A (p.Val11Ile),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+495937,NM_000492.3(CFTR):c.3874-2A>G,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Likely pathogenic,7.038751,plp,keep
+495939,NM_000492.3(CFTR):c.4027G>A (p.Gly1343Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+495941,NM_000492.3(CFTR):c.4053G>C (p.Lys1351Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+495946,NM_000492.3(CFTR):c.41A>T (p.Lys14Ile),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+495947,NM_000492.3(CFTR):c.4232A>C (p.Gln1411Pro),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+495951,NM_000492.3(CFTR):c.488del (p.Lys163fs),CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.068034,plp,keep
+495952,NM_000492.3(CFTR):c.531dup (p.Gly178fs),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.8341136,plp,keep
+495959,NM_000492.3(CFTR):c.811del (p.Ser271fs),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.068034,plp,keep
+495962,NM_000492.3(CFTR):c.870-2A>G,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,11.830599,plp,keep
+498029,NM_000492.3(CFTR):c.2658-2A>G,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,5.856363,plp,keep
+502030,NM_000492.3(CFTR):c.1582G>A (p.Glu528Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+502054,NM_000492.3(CFTR):c.4436G>A (p.Arg1479Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+502505,NM_000492.3(CFTR):c.3794G>T (p.Gly1265Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+517253,NM_000492.3(CFTR):c.3238A>C (p.Lys1080Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+522676,NM_000492.3(CFTR):c.13196C>T,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",other,stable_pathogenic,Pathogenic,4.368788,plp,keep
+526015,NM_000492.3(CFTR):c.1343T>C (p.Ile448Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+526016,NM_000492.3(CFTR):c.359C>T (p.Ala120Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+526017,NM_000492.3(CFTR):c.3161A>T (p.His1054Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+526018,NM_000492.3(CFTR):c.2620-2A>G,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,7.038751,plp,keep
+526020,NM_000492.3(CFTR):c.4256A>T (p.Asn1419Ile),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+526022,NM_000492.3(CFTR):c.1519A>T (p.Ile507Phe),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,4.6314073,plp,keep
+526023,NM_000492.3(CFTR):c.1504A>G (p.Ile502Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+526028,NC_000007.13:g.(?_117227773)_(117227921_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+526029,NC_000007.13:g.(?_117170933)_(117199729_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,4.307296,plp,keep
+549995,NM_000492.3(CFTR):c.1912C>T (p.Pro638Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+550500,NM_000492.3(CFTR):c.2057C>A (p.Ser686Tyr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+550522,NM_000492.3(CFTR):c.4031G>C (p.Cys1344Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+550836,NM_000492.3(CFTR):c.1950C>A (p.Phe650Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+551560,NM_000492.3(CFTR):c.3380G>A (p.Gly1127Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+554293,NM_000492.3(CFTR):c.305T>G (p.Leu102Arg),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+555228,NM_000492.3(CFTR):c.3485G>A (p.Arg1162Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+557448,NM_000492.3(CFTR):c.1766+2T>A,CFTR,Cystic fibrosis,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,4.4200053,plp,keep
+558250,NM_000492.3(CFTR):c.4297G>A (p.Glu1433Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+565487,NM_000492.3(CFTR):c.2770G>C (p.Asp924His),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+568739,NM_000492.3(CFTR):c.2627C>T (p.Ala876Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+569152,NM_000492.3(CFTR):c.1217G>A (p.Gly406Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+569342,NM_000492.3(CFTR):c.424A>G (p.Ile142Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+570891,NM_000492.3(CFTR):c.3013A>G (p.Ile1005Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+572004,NM_000492.3(CFTR):c.925G>A (p.Ala309Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+572478,NM_000492.3(CFTR):c.2974T>C (p.Phe992Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+572626,NM_000492.3(CFTR):c.3592G>A (p.Val1198Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+573871,NM_000492.3(CFTR):c.2354G>A (p.Arg785Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+575729,NM_000492.3(CFTR):c.76A>G (p.Lys26Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+577321,NM_000492.3(CFTR):c.4230C>G (p.Cys1410Trp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+578438,NM_000492.3(CFTR):c.2545T>A (p.Tyr849Asn),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+579240,NM_000492.3(CFTR):c.246G>A (p.Met82Ile),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+581675,NM_000492.3(CFTR):c.256A>G (p.Ile86Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+581853,NM_000492.3(CFTR):c.4242+6T>C,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",intronic,stable_vus,Uncertain significance,0.15205987,empty,needs_review
+582431,NM_000492.3(CFTR):c.613C>A (p.Pro205Thr),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic/Likely pathogenic,4.6314073,plp,upgrade
+582520,NM_000492.3(CFTR):c.766A>G (p.Ser256Gly),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+583122,NM_000492.3(CFTR):c.634A>G (p.Met212Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+583367,NM_000492.3(CFTR):c.1691A>G (p.Lys564Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+583471,NC_000007.13:g.(?_117170947)_(117199715_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+584230,NC_000007.13:g.(?_117144297)_(117149206_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.4145823,plp,keep
+596268,NM_000492.3(CFTR):c.4058del (p.Gln1352_Leu1353insTer),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic,11.1648245,plp,keep
+598646,NM_000492.3(CFTR):c.3895A>G (p.Thr1299Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+598648,NM_000492.3(CFTR):c.3001G>A (p.Val1001Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+598723,NM_000492.3(CFTR):c.3710G>A (p.Gly1237Asp),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+618565,NM_000492.4(CFTR):c.51del (p.Phe17fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,4.3178864,plp,keep
+618905,NM_000492.3(CFTR):c.3294G>T (p.Trp1098Cys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+618924,NM_000492.4(CFTR):c.1530_1531del (p.Ser511fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.8341136,plp,keep
+618940,NM_000492.4(CFTR):c.4028del (p.Gly1343fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, multiple submitters, no conflicts",frameshift,stable_pathogenic,Pathogenic,4.3178864,plp,keep
+626249,NM_000492.3(CFTR):c.*94C>T,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.3822322,blb,keep
+632754,NM_000492.3(CFTR):c.490A>G (p.Thr164Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, multiple submitters, no conflicts",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+634829,NM_000492.3(CFTR):c.1943del (p.Asp648fs),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,frameshift,stable_pathogenic,Pathogenic,9.760863,plp,keep
+634830,NM_000492.3(CFTR):c.3011_3019del (p.Ala1004_Ala1006del),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,inframe_indel,stable_pathogenic,Pathogenic,5.9754453,plp,keep
+634831,NM_000492.3(CFTR):c.(3367+1_3368-1)_(3468+1_3469-1)del,CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+634832,NM_000492.3(CFTR):c.3806T>A (p.Ile1269Asn),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+634833,NM_000492.3(CFTR):c.44T>C (p.Leu15Pro),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+634834,NM_000492.3(CFTR):c.1358T>C (p.Leu453Ser),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,4.6314073,plp,keep
+634836,NM_000492.3(CFTR):c.1420G>A (p.Glu474Lys),CFTR,Cystic fibrosis,Pathogenic,reviewed by expert panel,missense,stable_pathogenic,Pathogenic,2.5123549,plp,keep
+638165,NM_000492.3(CFTR):c.1116G>T (p.Gln372His),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,2.7199845,plp,keep
+638949,NM_000492.3(CFTR):c.1543_1555del (p.Tyr515fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.068034,plp,keep
+639167,NM_000492.3(CFTR):c.2570A>G (p.Lys857Arg),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+639695,NM_000492.3(CFTR):c.2946T>G (p.Ile982Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+640317,NM_000492.3(CFTR):c.3749_3751dup (p.Lys1250dup),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",inframe_indel,stable_vus,Uncertain significance,5.9754453,plp,upgrade
+643002,NM_000492.3(CFTR):c.4363T>G (p.Ser1455Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+645792,NM_000492.3(CFTR):c.743+2T>C,CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Likely pathogenic,7.038751,plp,keep
+645945,NM_000492.3(CFTR):c.3628A>C (p.Met1210Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",start_lost,stable_vus,Uncertain significance,2.965981,plp,upgrade
+646965,NC_000007.13:g.(?_117304732)_(117305628_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,12.308644,plp,keep
+647423,NM_000492.3(CFTR):c.1496C>T (p.Pro499Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+648221,NM_000492.3(CFTR):c.401G>A (p.Arg134Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+651248,NC_000007.13:g.(?_117267556)_(117267869_?)dup,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",other,stable_vus,Uncertain significance,7.5650525,plp,upgrade
+651282,NM_000492.3(CFTR):c.1199T>C (p.Phe400Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+651554,NM_000492.3(CFTR):c.3364A>G (p.Thr1122Ala),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+652476,NM_000492.3(CFTR):c.2743G>C (p.Val915Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+654289,NM_000492.3(CFTR):c.3452T>A (p.Ile1151Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+655139,NM_000492.3(CFTR):c.1269T>A (p.Asn423Lys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+655447,NM_000492.3(CFTR):c.2540A>G (p.Asn847Ser),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+655882,NM_000492.3(CFTR):c.2836A>G (p.Lys946Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+657031,NM_000492.3(CFTR):c.3642T>A (p.Asp1214Glu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.874043,plp,upgrade
+657458,NM_000492.3(CFTR):c.1342A>G (p.Ile448Val),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+658988,NC_000007.13:g.(?_117250563)_(117254777_?)del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,9.488354,plp,keep
+660266,NM_000492.3(CFTR):c.932T>G (p.Phe311Cys),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.7199845,plp,upgrade
+661254,NM_000492.3(CFTR):c.3473G>A (p.Arg1158Gln),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.6314073,plp,upgrade
+661390,NM_000492.3(CFTR):c.4261G>T (p.Val1421Leu),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+662650,NM_000492.3(CFTR):c.3807C>G (p.Ile1269Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.8346217,plp,upgrade
+662942,NM_000492.3(CFTR):c.1324A>T (p.Lys442Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep
+663482,NM_000492.3(CFTR):c.2757C>G (p.Tyr919Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,9.839736,plp,keep
+664643,NM_000492.3(CFTR):c.483_484insCC (p.Lys162fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.8341136,plp,keep
+665535,NM_000492.3(CFTR):c.3457G>A (p.Val1153Met),CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.5123549,plp,upgrade
+689440,NC_000007.14:g.117535266T>G,CFTR,Cystic fibrosis,Uncertain significance,"criteria provided, single submitter",other,stable_vus,Uncertain significance,7.207519,plp,upgrade
+690360,NG_016465.4:g.144084_151285del,CFTR,Cystic fibrosis,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.9620595,plp,keep
+694030,NM_000492.4(CFTR):c.274-5_274-2del,CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",intronic,stable_pathogenic,Pathogenic/Likely pathogenic,2.9284472,plp,keep
+694031,NM_000492.4(CFTR):c.544dup (p.Ser182fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.068034,plp,keep
+694032,NM_000492.4(CFTR):c.930del (p.Phe311fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,12.139579,plp,keep
+694033,NM_000492.4(CFTR):c.1391A>C (p.Lys464Thr),CFTR,Cystic fibrosis,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,4.874043,plp,keep
+694034,NM_000492.4(CFTR):c.3972del (p.Arg1325fs),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,12.139579,plp,keep
+694035,NM_000492.4(CFTR):c.2600T>G (p.Leu867Ter),CFTR,Cystic fibrosis,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.9074025,plp,keep

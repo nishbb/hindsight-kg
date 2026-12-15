@@ -1,0 +1,9 @@
+area,root,task,n,positives,method,auroc,lo,hi
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,review stars,0.5587199312714777,0.4917719072164949,0.627680412371134
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,R-GCN score,0.7350945017182131,0.6684911941580756,0.7973668384879725
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,GBM tabular,0.8255584192439863,0.7567310996563574,0.8853694158075601
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,GBM tabular + R-GCN,0.8331615120274914,0.7657903780068729,0.8894448024054982
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,GBM tabular + neighbour counts,0.819372852233677,0.7519480240549828,0.8737360395189003
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,GBM tabular + neighbour counts + R-GCN,0.8189003436426117,0.748668384879725,0.8728329037800687
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,delta: GBM tabular to + R-GCN,0.007603092783505128,-0.010066580756013703,0.02521692439862545
+interstitial_lung_disease,MONDO:0015925,downgrade,331,40,delta: GBM tabular + neighbour counts to + R-GCN,-0.0004725085910652904,-0.015640034364261167,0.015766752577319697

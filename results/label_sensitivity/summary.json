@@ -1,0 +1,147 @@
+{
+  "aggregate_rebuild_agreement_with_clinvar": 0.9999143175391997,
+  "conflict_only_where_a_T_submitter_moved": 132,
+  "downgraded": 4170,
+  "downgraded_latest_class": {
+    "BLB": 85,
+    "CONFLICT": 2459,
+    "VUS": 1626
+  },
+  "downgraded_where_a_T_submitter_moved_out_of_PLP": 468,
+  "gnn_delta": [
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.0022615707363133897,
+      "hi": 0.004759195088627598,
+      "lo": -0.00011435861365710615,
+      "outcome": "original (VUS, benign or conflict)",
+      "p": 0.06666666666666667,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": -0.004046468278631976,
+      "hi": -0.0023969235557494556,
+      "lo": -0.005547215001942671,
+      "outcome": "original (VUS, benign or conflict)",
+      "p": 0.0,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.0053452978269070694,
+      "hi": 0.00921173186135519,
+      "lo": 0.002103106593737908,
+      "outcome": "consensus only (VUS or benign)",
+      "p": 0.0,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": 0.0009262278415633762,
+      "hi": 0.0038126920960916285,
+      "lo": -0.0017660285016794814,
+      "outcome": "consensus only (VUS or benign)",
+      "p": 0.5,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": -0.00019825953972896215,
+      "hi": 0.0026378450602338767,
+      "lo": -0.0029816154605495472,
+      "outcome": "conflict only",
+      "p": 0.96,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": -0.0027804882210118453,
+      "hi": -0.0009455538077337273,
+      "lo": -0.0046508228019445375,
+      "outcome": "conflict only",
+      "p": 0.006666666666666667,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.011156472129146389,
+      "hi": 0.015965696582390082,
+      "lo": 0.005675207741124452,
+      "outcome": "per condition",
+      "p": 0.0,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": 0.008707472050636378,
+      "hi": 0.01274473565279961,
+      "lo": 0.005029009069206896,
+      "outcome": "per condition",
+      "p": 0.0,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.003317406402726486,
+      "hi": 0.011728551671485234,
+      "lo": -0.0048398065398914366,
+      "outcome": "per condition, consensus only",
+      "p": 0.44666666666666666,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": 0.007634989862551733,
+      "hi": 0.012300008044099343,
+      "lo": 0.0030546013045443855,
+      "outcome": "per condition, consensus only",
+      "p": 0.0,
+      "task": "downgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.06945273090849824,
+      "hi": 0.07675409508488407,
+      "lo": 0.06291316962430214,
+      "outcome": "original",
+      "p": 0.0,
+      "task": "upgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": 0.0037707200810184194,
+      "hi": 0.005672112921122632,
+      "lo": 0.0014298051649023701,
+      "outcome": "original",
+      "p": 0.0,
+      "task": "upgrade"
+    },
+    {
+      "baseline": "GBM tabular",
+      "delta": 0.08706323886534029,
+      "hi": 0.09680203270017554,
+      "lo": 0.07794118179717496,
+      "outcome": "per condition",
+      "p": 0.0,
+      "task": "upgrade"
+    },
+    {
+      "baseline": "GBM tabular + neighbour counts",
+      "delta": 0.004304387344069793,
+      "hi": 0.007632639185405521,
+      "lo": 0.0011836482971869567,
+      "outcome": "per condition",
+      "p": 0.013333333333333334,
+      "task": "upgrade"
+    }
+  ],
+  "models_refitted": true,
+  "n_checked": 128381,
+  "n_edges": 128384,
+  "per_condition_available": 105122,
+  "per_condition_differs_from_variant_level": 2635,
+  "variant_downgraded_but_condition_still_PLP": 2004,
+  "variant_downgraded_with_condition_class": 3443,
+  "variant_stable_PLP_but_condition_downgraded": 40
+}

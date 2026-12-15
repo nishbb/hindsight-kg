@@ -38,8 +38,9 @@ def metrics(y, p):
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--n-boot", type=int, default=2000)
+    ap.add_argument("--dir", default="m5", help="results subdirectory")
     args = ap.parse_args()
-    out = RESULTS_DIR / "m5"
+    out = RESULTS_DIR / args.dir
     v = {}
     for cfg in ("a", "b0", "b", "c", "d"):
         p = out / f"verdicts_{cfg}.csv"

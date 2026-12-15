@@ -28,6 +28,7 @@ import pandas as pd
 from sklearn.metrics import f1_score
 
 from kggc.agent.agent import AgentConfig, CachedLLM, audit_edge
+from kggc.agent.spend import SpendCapReached, SpendLedger
 from kggc.agent.tools import TimeTTools
 from kggc.eval.metrics import ece
 from kggc.utils import RESULTS_DIR, seed_everything, write_json
@@ -111,12 +112,16 @@ def main() -> None:
     ap.add_argument("--smoke", action="store_true", help="3 edges per class, configs b0 and c only")
     ap.add_argument("--configs", default="a,b0,b,c,d")
     ap.add_argument("--model", default=None, help="override KGGC_LLM_MODEL")
+    ap.add_argument("--out-tag", default=None, help="write to results/m5_<tag> instead")
     args = ap.parse_args()
     seed_everything(0)
     out = RESULTS_DIR / ("m5_smoke" if args.smoke else "m5")
     if args.model and args.smoke:
         out = out.with_name(out.name + "_" + args.model.split("/")[-1])
+    if args.out_tag:
+        out = out.with_name(f"{out.name}_{args.out_tag}")
     out.mkdir(parents=True, exist_ok=True)
+    ledger = SpendLedger.from_env()
     tools = TimeTTools("rgcn")
 
     sc = tools.scores.reset_index()
@@ -215,15 +220,20 @@ def main() -> None:
             acfg = AgentConfig(tools=names)
             if args.model:
                 acfg.model = args.model
-            llm = CachedLLM(acfg)
+            llm = CachedLLM(acfg, ledger=ledger)
 
             def one(i, llm=llm, budgets=budgets, names=names):
                 r = audit_edge(llm, lt, int(sample.loc[i, "variation_id"]), int(budgets[i]), names)
                 r["budget"] = int(budgets[i])
                 return r
 
-            with ThreadPoolExecutor(args.threads) as ex:
-                rows = list(ex.map(one, range(len(sample))))
+            try:
+                with ThreadPoolExecutor(args.threads) as ex:
+                    rows = list(ex.map(one, range(len(sample))))
+            except SpendCapReached as e:
+                # an incomplete configuration is never scored; its responses stay in the cache
+                print(f"{cfg_name}: stopped at the spend cap, not reported ({e})", flush=True)
+                break
             df = sample.merge(pd.DataFrame(rows).drop(columns=["trace"]), on="variation_id")
             (out / f"traces_{cfg_name}.jsonl").write_text(
                 "\n".join(json.dumps(r, default=str) for r in rows) + "\n"
@@ -234,7 +244,9 @@ def main() -> None:
     pd.DataFrame(results.values()).to_csv(out / "ablation_summary.csv", index=False)
     write_json(
         {
-            "model": AgentConfig().model,
+            "model": args.model or AgentConfig().model,
+            "enable_thinking": AgentConfig().enable_thinking,
+            "max_tokens": AgentConfig().max_tokens,
             "base_url": AgentConfig().base_url,
             "n_edges": len(sample),
             "results": results,

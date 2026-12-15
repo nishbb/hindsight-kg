@@ -1,6 +1,6 @@
 # Hindsight (kg-gc): which genotype-phenotype knowledge graph edges will be revised?
 
-Genotype-phenotype knowledge graphs treat every edge as equally true, but variant-disease assertions get revised. ClinVar publishes monthly archives, so we can build a knowledge graph exactly as it stood in **January 2020**, and check against the **November 2026** release which of its edges were later downgraded (pathogenic or likely pathogenic to uncertain, conflicting or benign) or upgraded (uncertain to pathogenic). That gives a real, prospective ground truth for knowledge-graph "garbage" with no manual labelling. We use it to test three hypotheses with a strict no-leakage protocol: (H1) a heterogeneous GNN trained on the 2020 graph scores the edges that were later revised as less plausible than simple baselines do; (H2) an LLM agent that combines GNN scores with time-restricted evidence retrieval audits edges better than either alone; (H3) cleaning low-trust edges improves downstream link prediction. **Results: H1 is supported for upgrades but not for downgrades, and simple neighbourhood counts capture most of the graph signal; H2 and H3 are not supported.** The repository also contains a fully cited per-variant evidence dossier (the QIAGEN problem) whose every sentence is machine-verified against a stored source record.
+Genotype-phenotype knowledge graphs treat every edge as equally true, but variant-disease assertions get revised. ClinVar publishes monthly archives, so we can build a knowledge graph exactly as it stood in **January 2020**, and check against the **November 2026** release which of its edges were later downgraded (pathogenic or likely pathogenic to uncertain, conflicting or benign) or upgraded (uncertain to pathogenic). That gives a real, prospective ground truth for knowledge-graph "garbage" with no manual labelling. We use it to test three hypotheses with a strict no-leakage protocol: (H1) a heterogeneous GNN trained on the 2020 graph scores the edges that were later revised as less plausible than simple baselines do; (H2) an LLM agent that combines GNN scores with time-restricted evidence retrieval audits edges better than either alone; (H3) cleaning low-trust edges improves downstream link prediction. **Results: H1 is supported for upgrades but not for downgrades under the pre-specified variant-level outcome, and simple neighbourhood counts capture most of the graph signal; H2 (tested with two LLMs) and H3 are not supported.** The repository also contains a fully cited per-variant evidence dossier (the QIAGEN problem) whose every sentence is machine-verified against a stored source record.
 
 Built for Nucleate Pittsburgh BioHack 2026: NVIDIA problem ("agentic frameworks that leverage GNNs to parse phenotype-genotype knowledge graphs") and QIAGEN problem ("mine and reconcile public data for a list of SNPs into cited plain-text summaries").
 
@@ -70,11 +70,25 @@ Paired bootstrap, does the graph add signal (AUROC delta):
 | upgrade | tabular to tabular + R-GCN | +0.070 (+0.063 to +0.077) |
 | upgrade | tabular + neighbour counts to + R-GCN | +0.004 (+0.002 to +0.006) |
 
-**Reading.** For downgrades, the GNN adds nothing beyond ClinVar metadata that curators already see or that the variant itself shows (in permutation importance missense consequence is the largest feature, followed by review stars, gnomAD frequency and likely versus definite pathogenic). For upgrades, graph context matters a lot (+0.070 AUROC), but leave-one-out counts of other variants in the same gene and disease capture almost all of it; the GNN adds a small residual +0.004. The R-GCN alone, trained without any outcome labels, matches the supervised tabular model for upgrades. Held-out time-T link prediction is strong (P/LP versus B/LB AUROC 0.978 to 0.981 across folds), and split conformal sets reach their nominal 90% coverage (0.901 for both classes). Full tables, stratification by review stars and HGNC gene group, and feature importance: `results/m3/`.
+**Reading.** For downgrades at the variant level, the GNN adds nothing significant beyond ClinVar metadata that curators already see or that the variant itself shows (in permutation importance missense consequence is the largest feature, followed by review stars, gnomAD frequency and likely versus definite pathogenic). For upgrades, graph context matters a lot (+0.070 AUROC), but leave-one-out counts of other variants in the same gene and disease capture almost all of it; the GNN adds a small residual +0.004. The R-GCN alone, trained without any outcome labels, matches the supervised tabular model for upgrades. Held-out time-T link prediction is strong (P/LP versus B/LB AUROC 0.978 to 0.981 across folds), and split conformal sets reach their nominal 90% coverage (0.901 for both classes). Full tables, stratification by review stars and HGNC gene group, and feature importance: `results/m3/`.
+
+#### Label sensitivity: what counts as a downgrade?
+
+Post hoc analysis (`scripts/label_sensitivity.py`, `results/label_sensitivity/`). Of the 4,170 downgrades, 2,459 are conflict-only. Of the 3,443 with a per-condition class in 2026, 2,004 are still P/LP for the condition they had at T: the variant-level label counts them as downgrades, the per-condition label does not. Change in AUROC when the R-GCN is added, downgrade task:
+
+| outcome definition | positives | added to GBM tabular | added to GBM tabular + neighbour counts |
+|---|---|---|---|
+| variant level (pre-specified) | 4,170 | +0.002 (-0.000 to +0.005) | -0.004 (-0.006 to -0.002) |
+| consensus only (VUS or benign) | 1,711 | +0.005 (+0.002 to +0.009) | +0.001 (-0.002 to +0.004) |
+| conflict only | 2,459 | -0.000 (-0.003 to +0.003) | -0.003 (-0.005 to -0.001) |
+| per condition | 1,479 | +0.011 (+0.006 to +0.016) | +0.009 (+0.005 to +0.013) |
+| per condition, consensus only | 897 | +0.003 (-0.005 to +0.012) | +0.008 (+0.003 to +0.012) |
+
+So the variant-level finding depends on the label: with per-condition outcomes the GNN adds a small signal over neighbour counts (0.805 to 0.814). These comparisons are post hoc and uncorrected, and they use only edges with a per-condition class. The upgrade result does not change (+0.004 over neighbour counts under both definitions).
 
 ### H2. Does an LLM audit agent beat the GNN? (320 edges, 80 per outcome)
 
-Model `nvidia/Nemotron-3_5-Lightning` (reasoning off) via Nebius Token Factory; truth from 2026 ClinVar; evidence restricted to T. Accuracy counts `needs_review` as wrong.
+**First run.** Model `nvidia/Nemotron-3_5-Lightning` (reasoning off) via Nebius Token Factory; truth from 2026 ClinVar; evidence restricted to T. Accuracy counts `needs_review` as wrong.
 
 | config | accuracy | macro-F1 | coverage | ECE | tool calls / edge |
 |---|---|---|---|---|---|
@@ -85,7 +99,22 @@ Model `nvidia/Nemotron-3_5-Lightning` (reasoning off) via Nebius Token Factory; 
 | (c) agent with GNN tools | 0.294 | 0.316 | 0.553 | 0.521 | 6.00 |
 | (d) agent with GNN tools + conformal budget | 0.328 | 0.372 | 0.619 | 0.485 | 5.93 |
 
-The GNN-only rule scores above every agent (agent minus GNN macro-F1 -0.14 to -0.21, all p < 0.001, paired bootstrap), but it is not a strong auditor. Always answering "keep" scores accuracy 0.500 and macro-F1 0.222 on this sample, so the GNN rule's accuracy gain over it is not significant (+0.050, 95% CI -0.022 to +0.119); its macro-F1 gain is (+0.294, CI +0.239 to +0.343) and comes mainly from upgrades (62 of 80 caught, 21 of 80 stable VUS wrongly upgraded). It caught only 6 of 80 downgrades. Agents downgrade almost every pathogenic edge (recall 0.89 to 0.99, precision 0.50 to 0.51, which is chance on this balanced sample) and rarely upgrade. Giving the agent GNN tools does not help by itself (b to c: +0.013 macro-F1, p = 0.64); spending tool calls according to conformal uncertainty does (c to d: +0.056, CI +0.011 to +0.104, p = 0.017), at matched mean tool calls. It also used 65% more prompt tokens, and it is one of 18 uncorrected comparisons, so we treat it as suggestive. **H2 is not supported.** Token cost for the whole evaluation was about 26M input and 0.6M output tokens (about $1.70 at the listed price). Traces: `results/m5/`.
+The GNN-only rule scores above every agent (agent minus GNN macro-F1 -0.14 to -0.21, all p < 0.001, paired bootstrap), but it is not a strong auditor. Always answering "keep" scores accuracy 0.500 and macro-F1 0.222 on this sample, so the GNN rule's accuracy gain over it is not significant (+0.050, 95% CI -0.022 to +0.119); its macro-F1 gain is (+0.294, CI +0.239 to +0.343) and comes mainly from upgrades (62 of 80 caught, 21 of 80 stable VUS wrongly upgraded). It caught only 6 of 80 downgrades. Agents downgrade almost every pathogenic edge (recall 0.89 to 0.99, precision 0.50 to 0.51, which is chance on this balanced sample) and rarely upgrade. Giving the agent GNN tools does not help by itself (b to c: +0.013 macro-F1, p = 0.64); spending tool calls according to conformal uncertainty does (c to d: +0.056, CI +0.011 to +0.104, p = 0.017), at matched mean tool calls. It also used 65% more prompt tokens, and it is one of 18 uncorrected comparisons, so we treated it as suggestive; it did not replicate in the second run below. Token cost for the whole evaluation was about 26M input and 0.6M output tokens (about $1.70 at the listed price). Traces: `results/m5/`.
+
+**Second run, stronger model.** `nvidia/Nemotron-3-Ultra-550b-a55b`, reasoning on, same 320 edges, settings fixed after a 12-edge smoke run on excluded edges.
+
+| config | accuracy | macro-F1 | coverage | accuracy when decided | ECE | tool calls / edge |
+|---|---|---|---|---|---|---|
+| (a) GNN only, conformal rule | **0.550** | **0.516** | 0.822 | 0.669 | 0.350 | 0 |
+| always answer "keep" (trivial baseline) | 0.500 | 0.222 | 1.000 | 0.500 | n/a | 0 |
+| LLM alone, no tools | 0.181 | 0.235 | 0.263 | 0.690 | 0.543 | 0 |
+| (b) agent without GNN tools | 0.356 | 0.408 | 0.537 | 0.663 | 0.401 | 5.13 |
+| (c) agent with GNN tools | 0.375 | 0.470 | 0.537 | 0.698 | 0.376 | 5.54 |
+| (d) agent with GNN tools + conformal budget | 0.303 | 0.395 | 0.409 | 0.740 | 0.441 | 3.80 |
+
+Against the first run, config c improves by +0.081 accuracy (CI +0.009 to +0.153) and +0.154 macro-F1 (CI +0.082 to +0.226), because the over-calling of downgrades is gone: 10 of 80 stable pathogenic edges wrongly downgraded instead of 76, at the price of 23 of 80 true downgrades caught instead of 79. It still scores below the GNN rule on accuracy (-0.175, CI -0.237 to -0.113); the macro-F1 gap is not significant (-0.046, CI -0.113 to +0.016). It is also below always-keep accuracy. Tools help the LLM (no tools to b: +0.173 macro-F1, CI +0.103 to +0.239); adding the GNN tools is not significant (b to c: +0.062, CI -0.008 to +0.132). **The conformal-budget gain did not replicate:** c to d is -0.075 macro-F1 (CI -0.140 to -0.004), and d is not call-matched here (3.80 against 5.54 calls). All comparisons are uncorrected. Model size and reasoning changed together, so their effects cannot be separated. Cost 21.81 USD at list price including the smoke run, under a hard 40 USD cap. Traces: `results/m5_ultra_think/`.
+
+**H2 is not supported with either model.**
 
 ### H3. Does cleaning help downstream? (gene-disease link prediction, 8,122 pairs that first appear in 2026)
 
@@ -116,13 +145,17 @@ The 20 official variants are in [results/qiagen_20/](results/qiagen_20/) with a 
 
 See [docs/case_study_copd.md](docs/case_study_copd.md) and `results/m7/copd_subgraph.png`. Only 12 time-T ClinVar edges are COPD-related; all 3 that were later downgraded had an empty GNN conformal set at T. The audit agent (config c) flagged all 10 pathogenic edges as downgrades (accuracy 3 of 12), repeating its M5 failure mode. SERPINA1 drops out under the time-T rule because its COPD GWAS support in the catalog dates from 2024.
 
+### Case studies in 12 disease areas
+
+`scripts/case_studies.py` selects time-T edges in a MONDO 2019 subtree and reports every method within it (`python scripts/case_studies.py --area long_qt`, or `--root MONDO:... --name ...` for a new area; reports in `results/case_studies/`). Eighteen area-task pairs in 11 areas have enough revised edges to evaluate. Adding the R-GCN to tabular plus neighbour counts is never significantly better and is significantly worse in 3 (familial hypercholesterolaemia downgrades; early infantile epilepsy downgrades and upgrades). Eleven of the 18 have only 22 to 48 positives, so intervals are wide. In cardiomyopathy, 153 of 453 downgrades are in one gene, ABCC6 (the pseudoxanthoma elasticum gene).
+
 ## Limitations
 
 * The outcome is ClinVar's own later view, not biological truth; "downgraded" includes edges that became conflicting because a new submitter disagreed.
-* Labels use the variant-level aggregate classification in 2026, not per-condition classifications.
+* The main labels use the variant-level aggregate classification in 2026; the label sensitivity analysis shows that the downgrade conclusion changes with per-condition labels.
 * Disease-phenotype HPO annotations from before 2020 are not available in complete form (archived copies are truncated), so the graph has gene-phenotype but not disease-phenotype edges.
 * HGT is undertrained (24 CPU epochs); neighbour-sampled and cuGraph training paths were not run (no GPU; `pyg-lib` has no wheel for the development machine).
-* The agent uses one small model with reasoning off; a stronger model might do better, and its pretraining postdates T.
+* Two LLMs from one family were tested, one run each; model size and reasoning changed together, and the pretraining of both postdates T. The COPD agent verdicts use the first model only.
 * The STaRK-Prime G-Retriever experiment (M6 part 2) was not run.
 * GPU hours used: 0.
 

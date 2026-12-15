@@ -1,0 +1,51 @@
+{
+  "base_url": "https://api.tokenfactory.nebius.com/v1/",
+  "enable_thinking": true,
+  "max_tokens": 6000,
+  "model": "nvidia/Nemotron-3-Ultra-550b-a55b",
+  "n_edges": 12,
+  "results": {
+    "b0": {
+      "accuracy": 0.3333333333333333,
+      "accuracy_on_decided": 0.8,
+      "accuracy_plp_pool": 0.3333333333333333,
+      "accuracy_vus_pool": 0.3333333333333333,
+      "completion_tokens_per_edge": 1290.0,
+      "config": "b0",
+      "coverage": 0.4166666666666667,
+      "ece": 0.4333333333333334,
+      "invalid_verdict_rate": 0.0,
+      "macro_f1": 0.26666666666666666,
+      "n": 12,
+      "parse_failure_rate": 0.0,
+      "precision_downgrade": 0.0,
+      "precision_upgrade": 0.0,
+      "prompt_tokens_per_edge": 493.75,
+      "recall_downgrade": 0.0,
+      "recall_upgrade": 0.0,
+      "tool_calls_per_edge": 0.0,
+      "unsupported_citation_rate": 0.0
+    },
+    "c": {
+      "accuracy": 0.5833333333333334,
+      "accuracy_on_decided": 0.7777777777777778,
+      "accuracy_plp_pool": 0.8333333333333334,
+      "accuracy_vus_pool": 0.3333333333333333,
+      "completion_tokens_per_edge": 2784.5,
+      "config": "c",
+      "coverage": 0.75,
+      "ece": 0.38250000000000006,
+      "invalid_verdict_rate": 0.0,
+      "macro_f1": 0.6888888888888888,
+      "n": 12,
+      "parse_failure_rate": 0.0,
+      "precision_downgrade": 1.0,
+      "precision_upgrade": 0.6666666666666666,
+      "prompt_tokens_per_edge": 14897.416666666666,
+      "recall_downgrade": 0.6666666666666666,
+      "recall_upgrade": 0.6666666666666666,
+      "tool_calls_per_edge": 5.25,
+      "unsupported_citation_rate": 0.01639344262295082
+    }
+  }
+}

@@ -1,0 +1,9 @@
+area,root,task,n,positives,method,auroc,lo,hi
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,review stars,0.5349416626154595,0.474006441419543,0.5695187165775402
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,R-GCN score,0.7725449684005833,0.6880742586290715,0.8493907997083131
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,GBM tabular,0.8672216820612543,0.821147301895965,0.9110628342245989
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,GBM tabular + R-GCN,0.8447982498784637,0.7876443242586291,0.8969023456490034
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,GBM tabular + neighbour counts,0.8412736995624697,0.7939778804083617,0.8902345649003403
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,GBM tabular + neighbour counts + R-GCN,0.8348930481283422,0.7832690204180847,0.8872204666990763
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,delta: GBM tabular to + R-GCN,-0.022423432182790526,-0.05698377491492473,0.014443060281964027
+pulmonary_arterial_hypertension,MONDO:0015924,downgrade,396,22,delta: GBM tabular + neighbour counts to + R-GCN,-0.006380651434127471,-0.02567604521147294,0.014257717549829959

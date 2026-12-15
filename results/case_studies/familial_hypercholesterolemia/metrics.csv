@@ -1,0 +1,9 @@
+area,root,task,n,positives,method,auroc,lo,hi
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,review stars,0.6369465791940019,0.5935350515463917,0.6716702905342081
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,R-GCN score,0.7690890346766636,0.742252014995314,0.8004319587628865
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,GBM tabular,0.8559550140581069,0.8332039831302718,0.8780134020618556
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,GBM tabular + R-GCN,0.8678631677600749,0.8466059512652296,0.8869184161199626
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,GBM tabular + neighbour counts,0.866427366447985,0.845982099343955,0.8847026241799437
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,GBM tabular + neighbour counts + R-GCN,0.8446354264292408,0.8199036082474227,0.8657577788191191
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,delta: GBM tabular to + R-GCN,0.01190815370196796,-0.001712277413308318,0.02486776007497658
+familial_hypercholesterolemia,MONDO:0005439,downgrade,1569,194,delta: GBM tabular + neighbour counts to + R-GCN,-0.021791940018744183,-0.03291930646672915,-0.009849859418931661

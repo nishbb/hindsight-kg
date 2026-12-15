@@ -119,65 +119,117 @@ def main() -> None:
         "",
     ]
 
-    p = R / "m5" / "ablation_summary.csv"
-    if p.exists():
-        a = pd.read_csv(p)
-        s5 = json.loads((R / "m5" / "summary.json").read_text())
-        names = {
-            "a": "(a) GNN only, conformal rule",
-            "b0": "LLM alone, no tools",
-            "b": "(b) agent without GNN tools",
-            "c": "(c) agent with GNN tools",
-            "d": "(d) agent with GNN tools + conformal budget",
-        }
-        L += [
-            f"## M5 / H2: audit agent ({s5['model']}, n = {s5['n_edges']} edges, balanced over the four outcomes)",
-            "",
-            "| config | accuracy | macro-F1 | coverage | accuracy when decided | ECE | tool calls / edge | prompt tokens / edge |",
-            "|---|---|---|---|---|---|---|---|",
-        ]
-        for r in a.itertuples():
-            L.append(
-                f"| {names.get(r.config, r.config)} | {r.accuracy:.3f} | {r.macro_f1:.3f} | {r.coverage:.3f} | {r.accuracy_on_decided:.3f} | {r.ece:.3f} | {r.tool_calls_per_edge:.2f} | {r.prompt_tokens_per_edge:,.0f} |"
-            )
-        L.append("")
-        tb = R / "m5" / "trivial_baseline.csv"
-        if tb.exists():
-            k = pd.read_csv(tb).iloc[0]
+    for run, title in (("m5", "first run"), ("m5_ultra_think", "second run")):
+        p = R / run / "ablation_summary.csv"
+        if p.exists():
+            a = pd.read_csv(p)
+            s5 = json.loads((R / run / "summary.json").read_text())
+            names = {
+                "a": "(a) GNN only, conformal rule",
+                "b0": "LLM alone, no tools",
+                "b": "(b) agent without GNN tools",
+                "c": "(c) agent with GNN tools",
+                "d": "(d) agent with GNN tools + conformal budget",
+            }
             L += [
-                f'Trivial baseline, always answer "keep": accuracy {k["accuracy"]:.3f}, macro-F1 {k["macro_f1"]:.3f}.',
+                f"## M5 / H2: audit agent, {title} ({s5['model']}, n = {s5['n_edges']} edges, balanced over the four outcomes)",
                 "",
+                "| config | accuracy | macro-F1 | coverage | accuracy when decided | ECE | tool calls / edge | prompt tokens / edge |",
+                "|---|---|---|---|---|---|---|---|",
             ]
-            conf = []
-            for cfg in ("a", "b0", "b", "c", "d"):
-                v = pd.read_csv(R / "m5" / f"verdicts_{cfg}.csv")
-
-                def hit(lab, ver, v=v):
-                    return int(((v["label"] == lab) & (v["verdict"] == ver)).sum())
-
-                conf.append(
-                    f"| {cfg} | {hit('downgraded', 'downgrade')} | {hit('stable_pathogenic', 'downgrade')} | {hit('upgraded', 'upgrade')} | {hit('stable_vus', 'upgrade')} |"
-                )
-            L += [
-                "| config | downgraded caught (of 80) | stable P/LP wrongly downgraded (of 80) | upgraded caught (of 80) | stable VUS wrongly upgraded (of 80) |",
-                "|---|---|---|---|---|",
-                *conf,
-                "",
-            ]
-        pd5 = R / "m5" / "paired_deltas.csv"
-        if pd5.exists():
-            dd = pd.read_csv(pd5)
-            L += [
-                "Paired bootstrap over the same edges (2,000 resamples):",
-                "",
-                "| from | to | metric | delta (95% CI) | p |",
-                "|---|---|---|---|---|",
-            ]
-            for r in dd.itertuples():
+            for r in a.itertuples():
                 L.append(
-                    f"| {r[1]} | {r.to} | {r.metric} | {r.delta:+.3f} ({r.lo:+.3f} to {r.hi:+.3f}) | {r.p_boot:.3f} |"
+                    f"| {names.get(r.config, r.config)} | {r.accuracy:.3f} | {r.macro_f1:.3f} | {r.coverage:.3f} | {r.accuracy_on_decided:.3f} | {r.ece:.3f} | {r.tool_calls_per_edge:.2f} | {r.prompt_tokens_per_edge:,.0f} |"
                 )
             L.append("")
+            tb = R / run / "trivial_baseline.csv"
+            if tb.exists():
+                k = pd.read_csv(tb).iloc[0]
+                L += [
+                    f'Trivial baseline, always answer "keep": accuracy {k["accuracy"]:.3f}, macro-F1 {k["macro_f1"]:.3f}.',
+                    "",
+                ]
+                conf = []
+                for cfg in ("a", "b0", "b", "c", "d"):
+                    v = pd.read_csv(R / run / f"verdicts_{cfg}.csv")
+
+                    def hit(lab, ver, v=v):
+                        return int(((v["label"] == lab) & (v["verdict"] == ver)).sum())
+
+                    conf.append(
+                        f"| {cfg} | {hit('downgraded', 'downgrade')} | {hit('stable_pathogenic', 'downgrade')} | {hit('upgraded', 'upgrade')} | {hit('stable_vus', 'upgrade')} |"
+                    )
+                L += [
+                    "| config | downgraded caught (of 80) | stable P/LP wrongly downgraded (of 80) | upgraded caught (of 80) | stable VUS wrongly upgraded (of 80) |",
+                    "|---|---|---|---|---|",
+                    *conf,
+                    "",
+                ]
+            pd5 = R / run / "paired_deltas.csv"
+            if pd5.exists():
+                dd = pd.read_csv(pd5)
+                L += [
+                    "Paired bootstrap over the same edges (2,000 resamples):",
+                    "",
+                    "| from | to | metric | delta (95% CI) | p |",
+                    "|---|---|---|---|---|",
+                ]
+                for r in dd.itertuples():
+                    L.append(
+                        f"| {r[1]} | {r.to} | {r.metric} | {r.delta:+.3f} ({r.lo:+.3f} to {r.hi:+.3f}) | {r.p_boot:.3f} |"
+                    )
+                L.append("")
+    p = R / "m5_ultra_think" / "vs_m5.csv"
+    if p.exists():
+        L += [
+            "## M5: second run minus first run, same config and edges (paired bootstrap)",
+            "",
+            "| config | metric | delta (95% CI) |",
+            "|---|---|---|",
+        ]
+        for r in pd.read_csv(p).itertuples():
+            L.append(f"| {r.config} | {r.metric} | {r.delta:+.3f} ({r.lo:+.3f} to {r.hi:+.3f}) |")
+        sp = json.loads((R / "m5_ultra_think" / "spend.json").read_text())
+        L += [
+            "",
+            f"Second-run spend: {sp['spent']:.2f} USD of a {sp['cap']:.0f} USD cap, {sp['calls']:,} calls.",
+            "",
+        ]
+    p = R / "label_sensitivity" / "summary.json"
+    if p.exists():
+        ls = json.loads(p.read_text())
+        au = pd.read_csv(R / "label_sensitivity" / "auroc_by_definition.csv")
+        L += [
+            "## Label sensitivity: AUROC under alternative outcomes",
+            "",
+            f"Of {ls['downgraded']:,} downgraded edges, {ls['downgraded_latest_class']['CONFLICT']:,} are conflict-only. Of {ls['variant_downgraded_with_condition_class']:,} with a per-condition class, {ls['variant_downgraded_but_condition_still_PLP']:,} are still P/LP for the condition at T.",
+            "",
+            "| task | outcome | n | positives | method | AUROC (95% CI) |",
+            "|---|---|---|---|---|---|",
+        ]
+        for r in au.itertuples():
+            L.append(
+                f"| {r.task} | {r.outcome} | {r.n:,} | {r.positives:,} | {r.method} | {r.auroc:.3f} ({r.lo:.3f} to {r.hi:.3f}) |"
+            )
+        L += ["", "| task | outcome | R-GCN added to | delta (95% CI) |", "|---|---|---|---|"]
+        for d in ls["gnn_delta"]:
+            L.append(
+                f"| {d['task']} | {d['outcome']} | {d['baseline']} | {d['delta']:+.3f} ({d['lo']:+.3f} to {d['hi']:+.3f}) |"
+            )
+        L.append("")
+    p = R / "case_studies" / "summary.csv"
+    if p.exists():
+        L += [
+            "## Case studies: AUROC by disease area",
+            "",
+            "| area | task | n | positives | method | value (95% CI) |",
+            "|---|---|---|---|---|---|",
+        ]
+        for r in pd.read_csv(p).itertuples():
+            L.append(
+                f"| {r.area} | {r.task} | {r.n:,} | {r.positives:,} | {r.method} | {r.auroc:.3f} ({r.lo:.3f} to {r.hi:.3f}) |"
+            )
+        L.append("")
 
     p = R / "m6" / "cleaning_summary.csv"
     if p.exists():

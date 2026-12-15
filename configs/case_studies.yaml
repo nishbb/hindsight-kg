@@ -1,0 +1,15 @@
+# Disease areas: MONDO 2019 roots. Chosen for clinical variety and for having enough revised edges
+# to evaluate; edge counts were seen when choosing, method performance was not.
+areas:
+  cardiomyopathy: {root: "MONDO:0004994"}
+  long_qt: {root: "MONDO:0002442"}
+  familial_hypercholesterolemia: {root: "MONDO:0005439"}
+  hereditary_breast_ovarian_cancer: {root: "MONDO:0003582"}
+  charcot_marie_tooth: {root: "MONDO:0015626"}
+  early_infantile_epilepsy: {root: "MONDO:0016021"}
+  retinitis_pigmentosa: {root: "MONDO:0019200"}
+  marfan_related: {root: "MONDO:0017310"}
+  cystic_fibrosis: {root: "MONDO:0009061"}
+  primary_ciliary_dyskinesia: {root: "MONDO:0016575"}
+  interstitial_lung_disease: {root: "MONDO:0015925"}
+  pulmonary_arterial_hypertension: {root: "MONDO:0015924"}

@@ -89,7 +89,7 @@ Time-T link prediction (hgt, 5 held-out folds): P/LP vs B/LB AUROC 0.955 to 0.96
 
 Conflict recall against ClinVar's conflicting flag (n=100): 1.00 from individual submissions alone. Submitter disagreement on the expert-panel set: 0.31. Haplotype pairs detected in the QIAGEN set: [['rs429358', 'rs7412']].
 
-## M5 / H2: audit agent (nvidia/Nemotron-3_5-Lightning, n = 320 edges, balanced over the four outcomes)
+## M5 / H2: audit agent, first run (nvidia/Nemotron-3_5-Lightning, n = 320 edges, balanced over the four outcomes)
 
 | config | accuracy | macro-F1 | coverage | accuracy when decided | ECE | tool calls / edge | prompt tokens / edge |
 |---|---|---|---|---|---|---|---|
@@ -131,6 +131,286 @@ Paired bootstrap over the same edges (2,000 resamples):
 | c | d | macro_f1 | +0.056 (+0.011 to +0.104) | 0.017 |
 | b | d | accuracy | +0.031 (-0.013 to +0.075) | 0.175 |
 | b | d | macro_f1 | +0.068 (+0.012 to +0.123) | 0.022 |
+
+## M5 / H2: audit agent, second run (nvidia/Nemotron-3-Ultra-550b-a55b, n = 320 edges, balanced over the four outcomes)
+
+| config | accuracy | macro-F1 | coverage | accuracy when decided | ECE | tool calls / edge | prompt tokens / edge |
+|---|---|---|---|---|---|---|---|
+| (a) GNN only, conformal rule | 0.550 | 0.516 | 0.822 | 0.669 | 0.350 | 0.00 | 0 |
+| LLM alone, no tools | 0.181 | 0.235 | 0.263 | 0.690 | 0.543 | 0.00 | 497 |
+| (c) agent with GNN tools | 0.375 | 0.470 | 0.537 | 0.698 | 0.376 | 5.54 | 16,342 |
+| (d) agent with GNN tools + conformal budget | 0.303 | 0.395 | 0.409 | 0.740 | 0.441 | 3.80 | 11,424 |
+| (b) agent without GNN tools | 0.356 | 0.408 | 0.537 | 0.663 | 0.401 | 5.13 | 13,823 |
+
+Trivial baseline, always answer "keep": accuracy 0.500, macro-F1 0.222.
+
+| config | downgraded caught (of 80) | stable P/LP wrongly downgraded (of 80) | upgraded caught (of 80) | stable VUS wrongly upgraded (of 80) |
+|---|---|---|---|---|
+| a | 6 | 1 | 62 | 21 |
+| b0 | 11 | 12 | 4 | 0 |
+| b | 36 | 17 | 7 | 1 |
+| c | 23 | 10 | 28 | 10 |
+| d | 21 | 6 | 14 | 0 |
+
+Paired bootstrap over the same edges (2,000 resamples):
+
+| from | to | metric | delta (95% CI) | p |
+|---|---|---|---|---|
+| keep | a | accuracy | +0.050 (-0.022 to +0.119) | 0.161 |
+| keep | a | macro_f1 | +0.294 (+0.239 to +0.343) | 0.000 |
+| a | b0 | accuracy | -0.369 (-0.437 to -0.300) | 0.000 |
+| a | b0 | macro_f1 | -0.281 (-0.354 to -0.203) | 0.000 |
+| a | b | accuracy | -0.194 (-0.269 to -0.119) | 0.000 |
+| a | b | macro_f1 | -0.108 (-0.183 to -0.036) | 0.002 |
+| a | c | accuracy | -0.175 (-0.237 to -0.113) | 0.000 |
+| a | c | macro_f1 | -0.046 (-0.113 to +0.016) | 0.144 |
+| a | d | accuracy | -0.247 (-0.313 to -0.181) | 0.000 |
+| a | d | macro_f1 | -0.120 (-0.192 to -0.047) | 0.001 |
+| b0 | b | accuracy | +0.175 (+0.119 to +0.228) | 0.000 |
+| b0 | b | macro_f1 | +0.173 (+0.103 to +0.239) | 0.000 |
+| b | c | accuracy | +0.019 (-0.044 to +0.081) | 0.589 |
+| b | c | macro_f1 | +0.062 (-0.008 to +0.132) | 0.082 |
+| c | d | accuracy | -0.072 (-0.128 to -0.016) | 0.013 |
+| c | d | macro_f1 | -0.075 (-0.140 to -0.004) | 0.036 |
+| b | d | accuracy | -0.053 (-0.109 to +0.009) | 0.089 |
+| b | d | macro_f1 | -0.013 (-0.080 to +0.056) | 0.692 |
+
+## M5: second run minus first run, same config and edges (paired bootstrap)
+
+| config | metric | delta (95% CI) |
+|---|---|---|
+| b0 | accuracy | -0.125 (-0.184 to -0.062) |
+| b0 | macro_f1 | -0.073 (-0.136 to -0.007) |
+| b | accuracy | +0.059 (+0.000 to +0.122) |
+| b | macro_f1 | +0.105 (+0.038 to +0.169) |
+| c | accuracy | +0.081 (+0.009 to +0.153) |
+| c | macro_f1 | +0.154 (+0.082 to +0.226) |
+| d | accuracy | -0.025 (-0.097 to +0.047) |
+| d | macro_f1 | +0.024 (-0.051 to +0.098) |
+
+Second-run spend: 21.81 USD of a 40 USD cap, 6,003 calls.
+
+## Label sensitivity: AUROC under alternative outcomes
+
+Of 4,170 downgraded edges, 2,459 are conflict-only. Of 3,443 with a per-condition class, 2,004 are still P/LP for the condition at T.
+
+| task | outcome | n | positives | method | AUROC (95% CI) |
+|---|---|---|---|---|---|
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | review stars | 0.610 (0.604 to 0.618) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | gnomAD v2.1.1 AF | 0.660 (0.652 to 0.668) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | R-GCN score | 0.723 (0.716 to 0.730) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | GBM tabular | 0.837 (0.831 to 0.842) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | GBM tabular + R-GCN | 0.839 (0.833 to 0.845) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | GBM tabular + neighbour counts | 0.848 (0.842 to 0.854) |
+| downgrade | original (VUS, benign or conflict) | 54,892 | 4,170 | GBM tabular + neighbour counts + R-GCN | 0.844 (0.839 to 0.850) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | review stars | 0.717 (0.708 to 0.726) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | gnomAD v2.1.1 AF | 0.641 (0.630 to 0.654) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | R-GCN score | 0.758 (0.747 to 0.767) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | GBM tabular | 0.860 (0.852 to 0.869) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | GBM tabular + R-GCN | 0.865 (0.857 to 0.874) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | GBM tabular + neighbour counts | 0.868 (0.860 to 0.876) |
+| downgrade | consensus only (VUS or benign) | 52,433 | 1,711 | GBM tabular + neighbour counts + R-GCN | 0.869 (0.861 to 0.877) |
+| downgrade | conflict only | 53,181 | 2,459 | review stars | 0.535 (0.526 to 0.545) |
+| downgrade | conflict only | 53,181 | 2,459 | gnomAD v2.1.1 AF | 0.673 (0.663 to 0.683) |
+| downgrade | conflict only | 53,181 | 2,459 | R-GCN score | 0.699 (0.689 to 0.708) |
+| downgrade | conflict only | 53,181 | 2,459 | GBM tabular | 0.842 (0.834 to 0.850) |
+| downgrade | conflict only | 53,181 | 2,459 | GBM tabular + R-GCN | 0.842 (0.834 to 0.850) |
+| downgrade | conflict only | 53,181 | 2,459 | GBM tabular + neighbour counts | 0.852 (0.844 to 0.859) |
+| downgrade | conflict only | 53,181 | 2,459 | GBM tabular + neighbour counts + R-GCN | 0.849 (0.842 to 0.856) |
+| downgrade | per condition | 47,657 | 1,479 | review stars | 0.595 (0.583 to 0.607) |
+| downgrade | per condition | 47,657 | 1,479 | gnomAD v2.1.1 AF | 0.664 (0.650 to 0.677) |
+| downgrade | per condition | 47,657 | 1,479 | R-GCN score | 0.725 (0.714 to 0.736) |
+| downgrade | per condition | 47,657 | 1,479 | GBM tabular | 0.797 (0.786 to 0.807) |
+| downgrade | per condition | 47,657 | 1,479 | GBM tabular + R-GCN | 0.808 (0.797 to 0.818) |
+| downgrade | per condition | 47,657 | 1,479 | GBM tabular + neighbour counts | 0.805 (0.794 to 0.816) |
+| downgrade | per condition | 47,657 | 1,479 | GBM tabular + neighbour counts + R-GCN | 0.814 (0.804 to 0.824) |
+| downgrade | per condition, consensus only | 47,075 | 897 | review stars | 0.654 (0.640 to 0.668) |
+| downgrade | per condition, consensus only | 47,075 | 897 | gnomAD v2.1.1 AF | 0.659 (0.645 to 0.675) |
+| downgrade | per condition, consensus only | 47,075 | 897 | R-GCN score | 0.732 (0.717 to 0.747) |
+| downgrade | per condition, consensus only | 47,075 | 897 | GBM tabular | 0.802 (0.789 to 0.815) |
+| downgrade | per condition, consensus only | 47,075 | 897 | GBM tabular + R-GCN | 0.806 (0.794 to 0.818) |
+| downgrade | per condition, consensus only | 47,075 | 897 | GBM tabular + neighbour counts | 0.799 (0.786 to 0.815) |
+| downgrade | per condition, consensus only | 47,075 | 897 | GBM tabular + neighbour counts + R-GCN | 0.807 (0.794 to 0.821) |
+| upgrade | original | 73,492 | 2,131 | review stars | 0.432 (0.422 to 0.441) |
+| upgrade | original | 73,492 | 2,131 | gnomAD v2.1.1 AF | 0.628 (0.619 to 0.635) |
+| upgrade | original | 73,492 | 2,131 | R-GCN score | 0.819 (0.811 to 0.827) |
+| upgrade | original | 73,492 | 2,131 | GBM tabular | 0.812 (0.804 to 0.820) |
+| upgrade | original | 73,492 | 2,131 | GBM tabular + R-GCN | 0.882 (0.875 to 0.888) |
+| upgrade | original | 73,492 | 2,131 | GBM tabular + neighbour counts | 0.895 (0.889 to 0.901) |
+| upgrade | original | 73,492 | 2,131 | GBM tabular + neighbour counts + R-GCN | 0.899 (0.892 to 0.905) |
+| upgrade | per condition | 57,414 | 1,529 | review stars | 0.474 (0.465 to 0.481) |
+| upgrade | per condition | 57,414 | 1,529 | gnomAD v2.1.1 AF | 0.608 (0.598 to 0.619) |
+| upgrade | per condition | 57,414 | 1,529 | R-GCN score | 0.791 (0.780 to 0.802) |
+| upgrade | per condition | 57,414 | 1,529 | GBM tabular | 0.765 (0.752 to 0.778) |
+| upgrade | per condition | 57,414 | 1,529 | GBM tabular + R-GCN | 0.852 (0.842 to 0.862) |
+| upgrade | per condition | 57,414 | 1,529 | GBM tabular + neighbour counts | 0.873 (0.864 to 0.880) |
+| upgrade | per condition | 57,414 | 1,529 | GBM tabular + neighbour counts + R-GCN | 0.877 (0.868 to 0.885) |
+
+| task | outcome | R-GCN added to | delta (95% CI) |
+|---|---|---|---|
+| downgrade | original (VUS, benign or conflict) | GBM tabular | +0.002 (-0.000 to +0.005) |
+| downgrade | original (VUS, benign or conflict) | GBM tabular + neighbour counts | -0.004 (-0.006 to -0.002) |
+| downgrade | consensus only (VUS or benign) | GBM tabular | +0.005 (+0.002 to +0.009) |
+| downgrade | consensus only (VUS or benign) | GBM tabular + neighbour counts | +0.001 (-0.002 to +0.004) |
+| downgrade | conflict only | GBM tabular | -0.000 (-0.003 to +0.003) |
+| downgrade | conflict only | GBM tabular + neighbour counts | -0.003 (-0.005 to -0.001) |
+| downgrade | per condition | GBM tabular | +0.011 (+0.006 to +0.016) |
+| downgrade | per condition | GBM tabular + neighbour counts | +0.009 (+0.005 to +0.013) |
+| downgrade | per condition, consensus only | GBM tabular | +0.003 (-0.005 to +0.012) |
+| downgrade | per condition, consensus only | GBM tabular + neighbour counts | +0.008 (+0.003 to +0.012) |
+| upgrade | original | GBM tabular | +0.069 (+0.063 to +0.077) |
+| upgrade | original | GBM tabular + neighbour counts | +0.004 (+0.001 to +0.006) |
+| upgrade | per condition | GBM tabular | +0.087 (+0.078 to +0.097) |
+| upgrade | per condition | GBM tabular + neighbour counts | +0.004 (+0.001 to +0.008) |
+
+## Case studies: AUROC by disease area
+
+| area | task | n | positives | method | value (95% CI) |
+|---|---|---|---|---|---|
+| cardiomyopathy | downgrade | 3,426 | 453 | review stars | 0.619 (0.593 to 0.646) |
+| cardiomyopathy | downgrade | 3,426 | 453 | R-GCN score | 0.751 (0.728 to 0.772) |
+| cardiomyopathy | downgrade | 3,426 | 453 | GBM tabular | 0.809 (0.789 to 0.829) |
+| cardiomyopathy | downgrade | 3,426 | 453 | GBM tabular + R-GCN | 0.836 (0.817 to 0.855) |
+| cardiomyopathy | downgrade | 3,426 | 453 | GBM tabular + neighbour counts | 0.846 (0.830 to 0.865) |
+| cardiomyopathy | downgrade | 3,426 | 453 | GBM tabular + neighbour counts + R-GCN | 0.847 (0.831 to 0.865) |
+| cardiomyopathy | downgrade | 3,426 | 453 | delta: GBM tabular to + R-GCN | 0.027 (0.018 to 0.035) |
+| cardiomyopathy | downgrade | 3,426 | 453 | delta: GBM tabular + neighbour counts to + R-GCN | 0.001 (-0.004 to 0.006) |
+| cardiomyopathy | upgrade | 5,165 | 120 | review stars | 0.506 (0.473 to 0.541) |
+| cardiomyopathy | upgrade | 5,165 | 120 | R-GCN score | 0.809 (0.776 to 0.842) |
+| cardiomyopathy | upgrade | 5,165 | 120 | GBM tabular | 0.729 (0.686 to 0.771) |
+| cardiomyopathy | upgrade | 5,165 | 120 | GBM tabular + R-GCN | 0.829 (0.799 to 0.861) |
+| cardiomyopathy | upgrade | 5,165 | 120 | GBM tabular + neighbour counts | 0.871 (0.845 to 0.898) |
+| cardiomyopathy | upgrade | 5,165 | 120 | GBM tabular + neighbour counts + R-GCN | 0.875 (0.848 to 0.899) |
+| cardiomyopathy | upgrade | 5,165 | 120 | delta: GBM tabular to + R-GCN | 0.100 (0.069 to 0.129) |
+| cardiomyopathy | upgrade | 5,165 | 120 | delta: GBM tabular + neighbour counts to + R-GCN | 0.003 (-0.006 to 0.014) |
+| long_qt | downgrade | 272 | 42 | review stars | 0.517 (0.449 to 0.594) |
+| long_qt | downgrade | 272 | 42 | R-GCN score | 0.681 (0.599 to 0.758) |
+| long_qt | downgrade | 272 | 42 | GBM tabular | 0.809 (0.750 to 0.868) |
+| long_qt | downgrade | 272 | 42 | GBM tabular + R-GCN | 0.812 (0.752 to 0.869) |
+| long_qt | downgrade | 272 | 42 | GBM tabular + neighbour counts | 0.814 (0.748 to 0.870) |
+| long_qt | downgrade | 272 | 42 | GBM tabular + neighbour counts + R-GCN | 0.813 (0.747 to 0.866) |
+| long_qt | downgrade | 272 | 42 | delta: GBM tabular to + R-GCN | 0.003 (-0.016 to 0.024) |
+| long_qt | downgrade | 272 | 42 | delta: GBM tabular + neighbour counts to + R-GCN | -0.000 (-0.028 to 0.025) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | review stars | 0.637 (0.594 to 0.672) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | R-GCN score | 0.769 (0.742 to 0.800) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | GBM tabular | 0.856 (0.833 to 0.878) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | GBM tabular + R-GCN | 0.868 (0.847 to 0.887) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | GBM tabular + neighbour counts | 0.866 (0.846 to 0.885) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | GBM tabular + neighbour counts + R-GCN | 0.845 (0.820 to 0.866) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | delta: GBM tabular to + R-GCN | 0.012 (-0.002 to 0.025) |
+| familial_hypercholesterolemia | downgrade | 1,569 | 194 | delta: GBM tabular + neighbour counts to + R-GCN | -0.022 (-0.033 to -0.010) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | review stars | 0.868 (0.839 to 0.896) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | R-GCN score | 0.674 (0.543 to 0.807) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | GBM tabular | 0.905 (0.863 to 0.939) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | GBM tabular + R-GCN | 0.909 (0.872 to 0.943) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | GBM tabular + neighbour counts | 0.886 (0.841 to 0.929) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | GBM tabular + neighbour counts + R-GCN | 0.887 (0.837 to 0.931) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | delta: GBM tabular to + R-GCN | 0.004 (-0.006 to 0.016) |
+| hereditary_breast_ovarian_cancer | downgrade | 3,460 | 24 | delta: GBM tabular + neighbour counts to + R-GCN | 0.001 (-0.010 to 0.013) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | review stars | 0.486 (0.407 to 0.565) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | R-GCN score | 0.551 (0.470 to 0.642) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | GBM tabular | 0.593 (0.503 to 0.686) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | GBM tabular + R-GCN | 0.684 (0.604 to 0.756) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | GBM tabular + neighbour counts | 0.591 (0.507 to 0.669) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | GBM tabular + neighbour counts + R-GCN | 0.628 (0.546 to 0.715) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | delta: GBM tabular to + R-GCN | 0.091 (0.024 to 0.168) |
+| hereditary_breast_ovarian_cancer | upgrade | 839 | 43 | delta: GBM tabular + neighbour counts to + R-GCN | 0.037 (-0.018 to 0.084) |
+| charcot_marie_tooth | downgrade | 488 | 54 | review stars | 0.657 (0.590 to 0.717) |
+| charcot_marie_tooth | downgrade | 488 | 54 | R-GCN score | 0.655 (0.576 to 0.727) |
+| charcot_marie_tooth | downgrade | 488 | 54 | GBM tabular | 0.741 (0.672 to 0.801) |
+| charcot_marie_tooth | downgrade | 488 | 54 | GBM tabular + R-GCN | 0.712 (0.639 to 0.776) |
+| charcot_marie_tooth | downgrade | 488 | 54 | GBM tabular + neighbour counts | 0.737 (0.666 to 0.798) |
+| charcot_marie_tooth | downgrade | 488 | 54 | GBM tabular + neighbour counts + R-GCN | 0.738 (0.668 to 0.801) |
+| charcot_marie_tooth | downgrade | 488 | 54 | delta: GBM tabular to + R-GCN | -0.030 (-0.057 to -0.003) |
+| charcot_marie_tooth | downgrade | 488 | 54 | delta: GBM tabular + neighbour counts to + R-GCN | 0.001 (-0.013 to 0.016) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | review stars | 0.263 (0.233 to 0.294) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | R-GCN score | 0.795 (0.768 to 0.818) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | GBM tabular | 0.826 (0.803 to 0.850) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | GBM tabular + R-GCN | 0.853 (0.836 to 0.873) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | GBM tabular + neighbour counts | 0.855 (0.837 to 0.874) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | GBM tabular + neighbour counts + R-GCN | 0.861 (0.843 to 0.880) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | delta: GBM tabular to + R-GCN | 0.027 (0.011 to 0.043) |
+| charcot_marie_tooth | upgrade | 2,810 | 229 | delta: GBM tabular + neighbour counts to + R-GCN | 0.006 (-0.003 to 0.014) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | review stars | 0.591 (0.527 to 0.658) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | R-GCN score | 0.713 (0.660 to 0.766) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | GBM tabular | 0.811 (0.764 to 0.855) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | GBM tabular + R-GCN | 0.800 (0.748 to 0.846) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | GBM tabular + neighbour counts | 0.814 (0.756 to 0.863) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | GBM tabular + neighbour counts + R-GCN | 0.788 (0.731 to 0.836) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | delta: GBM tabular to + R-GCN | -0.011 (-0.033 to 0.008) |
+| early_infantile_epilepsy | downgrade | 954 | 48 | delta: GBM tabular + neighbour counts to + R-GCN | -0.025 (-0.044 to -0.005) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | review stars | 0.476 (0.459 to 0.497) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | R-GCN score | 0.758 (0.708 to 0.803) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | GBM tabular | 0.758 (0.723 to 0.792) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | GBM tabular + R-GCN | 0.819 (0.781 to 0.856) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | GBM tabular + neighbour counts | 0.873 (0.849 to 0.895) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | GBM tabular + neighbour counts + R-GCN | 0.860 (0.837 to 0.883) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | delta: GBM tabular to + R-GCN | 0.061 (0.008 to 0.114) |
+| early_infantile_epilepsy | upgrade | 1,398 | 92 | delta: GBM tabular + neighbour counts to + R-GCN | -0.013 (-0.025 to -0.001) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | review stars | 0.557 (0.505 to 0.611) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | R-GCN score | 0.767 (0.709 to 0.820) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | GBM tabular | 0.844 (0.794 to 0.889) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | GBM tabular + R-GCN | 0.863 (0.817 to 0.906) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | GBM tabular + neighbour counts | 0.853 (0.807 to 0.901) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | GBM tabular + neighbour counts + R-GCN | 0.860 (0.814 to 0.905) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | delta: GBM tabular to + R-GCN | 0.019 (-0.001 to 0.038) |
+| retinitis_pigmentosa | downgrade | 975 | 86 | delta: GBM tabular + neighbour counts to + R-GCN | 0.007 (-0.005 to 0.019) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | review stars | 0.458 (0.421 to 0.496) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | R-GCN score | 0.878 (0.804 to 0.935) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | GBM tabular | 0.934 (0.879 to 0.976) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | GBM tabular + R-GCN | 0.949 (0.902 to 0.983) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | GBM tabular + neighbour counts | 0.948 (0.915 to 0.976) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | GBM tabular + neighbour counts + R-GCN | 0.958 (0.928 to 0.982) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | delta: GBM tabular to + R-GCN | 0.015 (-0.013 to 0.047) |
+| retinitis_pigmentosa | upgrade | 758 | 35 | delta: GBM tabular + neighbour counts to + R-GCN | 0.010 (-0.001 to 0.027) |
+| marfan_related | downgrade | 810 | 43 | review stars | 0.432 (0.359 to 0.505) |
+| marfan_related | downgrade | 810 | 43 | R-GCN score | 0.773 (0.704 to 0.836) |
+| marfan_related | downgrade | 810 | 43 | GBM tabular | 0.837 (0.780 to 0.885) |
+| marfan_related | downgrade | 810 | 43 | GBM tabular + R-GCN | 0.842 (0.788 to 0.892) |
+| marfan_related | downgrade | 810 | 43 | GBM tabular + neighbour counts | 0.843 (0.788 to 0.895) |
+| marfan_related | downgrade | 810 | 43 | GBM tabular + neighbour counts + R-GCN | 0.853 (0.798 to 0.901) |
+| marfan_related | downgrade | 810 | 43 | delta: GBM tabular to + R-GCN | 0.005 (-0.016 to 0.029) |
+| marfan_related | downgrade | 810 | 43 | delta: GBM tabular + neighbour counts to + R-GCN | 0.010 (-0.011 to 0.032) |
+| marfan_related | upgrade | 443 | 23 | review stars | 0.302 (0.203 to 0.403) |
+| marfan_related | upgrade | 443 | 23 | R-GCN score | 0.829 (0.753 to 0.894) |
+| marfan_related | upgrade | 443 | 23 | GBM tabular | 0.880 (0.822 to 0.925) |
+| marfan_related | upgrade | 443 | 23 | GBM tabular + R-GCN | 0.871 (0.815 to 0.918) |
+| marfan_related | upgrade | 443 | 23 | GBM tabular + neighbour counts | 0.868 (0.810 to 0.919) |
+| marfan_related | upgrade | 443 | 23 | GBM tabular + neighbour counts + R-GCN | 0.863 (0.817 to 0.907) |
+| marfan_related | upgrade | 443 | 23 | delta: GBM tabular to + R-GCN | -0.009 (-0.052 to 0.042) |
+| marfan_related | upgrade | 443 | 23 | delta: GBM tabular + neighbour counts to + R-GCN | -0.005 (-0.028 to 0.022) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | review stars | 0.530 (0.421 to 0.655) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | R-GCN score | 0.684 (0.576 to 0.798) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | GBM tabular | 0.703 (0.584 to 0.810) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | GBM tabular + R-GCN | 0.723 (0.614 to 0.822) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | GBM tabular + neighbour counts | 0.755 (0.643 to 0.863) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | GBM tabular + neighbour counts + R-GCN | 0.751 (0.641 to 0.859) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | delta: GBM tabular to + R-GCN | 0.020 (-0.024 to 0.070) |
+| primary_ciliary_dyskinesia | downgrade | 522 | 23 | delta: GBM tabular + neighbour counts to + R-GCN | -0.004 (-0.025 to 0.020) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | review stars | 0.486 (0.481 to 0.490) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | R-GCN score | 0.744 (0.604 to 0.861) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | GBM tabular | 0.759 (0.635 to 0.864) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | GBM tabular + R-GCN | 0.789 (0.667 to 0.887) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | GBM tabular + neighbour counts | 0.814 (0.694 to 0.904) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | GBM tabular + neighbour counts + R-GCN | 0.811 (0.696 to 0.899) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | delta: GBM tabular to + R-GCN | 0.029 (-0.033 to 0.083) |
+| primary_ciliary_dyskinesia | upgrade | 1,408 | 22 | delta: GBM tabular + neighbour counts to + R-GCN | -0.003 (-0.032 to 0.033) |
+| interstitial_lung_disease | downgrade | 331 | 40 | review stars | 0.559 (0.492 to 0.628) |
+| interstitial_lung_disease | downgrade | 331 | 40 | R-GCN score | 0.735 (0.668 to 0.797) |
+| interstitial_lung_disease | downgrade | 331 | 40 | GBM tabular | 0.826 (0.757 to 0.885) |
+| interstitial_lung_disease | downgrade | 331 | 40 | GBM tabular + R-GCN | 0.833 (0.766 to 0.889) |
+| interstitial_lung_disease | downgrade | 331 | 40 | GBM tabular + neighbour counts | 0.819 (0.752 to 0.874) |
+| interstitial_lung_disease | downgrade | 331 | 40 | GBM tabular + neighbour counts + R-GCN | 0.819 (0.749 to 0.873) |
+| interstitial_lung_disease | downgrade | 331 | 40 | delta: GBM tabular to + R-GCN | 0.008 (-0.010 to 0.025) |
+| interstitial_lung_disease | downgrade | 331 | 40 | delta: GBM tabular + neighbour counts to + R-GCN | -0.000 (-0.016 to 0.016) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | review stars | 0.535 (0.474 to 0.570) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | R-GCN score | 0.773 (0.688 to 0.849) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | GBM tabular | 0.867 (0.821 to 0.911) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | GBM tabular + R-GCN | 0.845 (0.788 to 0.897) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | GBM tabular + neighbour counts | 0.841 (0.794 to 0.890) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | GBM tabular + neighbour counts + R-GCN | 0.835 (0.783 to 0.887) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | delta: GBM tabular to + R-GCN | -0.022 (-0.057 to 0.014) |
+| pulmonary_arterial_hypertension | downgrade | 396 | 22 | delta: GBM tabular + neighbour counts to + R-GCN | -0.006 (-0.026 to 0.014) |
 
 ## M6 / H3: cleaning and downstream gene-disease link prediction (prospective, 2026 pairs)
 

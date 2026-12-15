@@ -187,3 +187,12 @@ Agent (config c, Nebius Nemotron-3_5-Lightning) on the 12 edges: 10 downgrade, 2
 * The paper said downgrades are predicted mostly by how the assertion was made. Permutation importance ranks missense consequence first. Corrected.
 * The COPD note said conformal sets separated cases better than the agent. They were also empty for 4 of 7 stable pathogenic edges. Corrected.
 * The explanation for H3 is now labelled untested, and the c to d gain is labelled suggestive (65% more prompt tokens, 18 uncorrected comparisons).
+
+## Stronger audit agent, label sensitivity and case studies (2026-11-24)
+
+* M5 rerun on the same 320 edges with `nvidia/Nemotron-3-Ultra-550b-a55b`, reasoning on (max 6,000 output tokens), settings fixed after a 12-edge smoke run on the excluded smoke edges. Cost 21.81 USD by the ledger at list price without cache discount, under a hard 40 USD cap (`src/kggc/agent/spend.py`). Results: `results/m5_ultra_think/`.
+* Config c rose from macro-F1 0.316 to 0.470 and from accuracy 0.294 to 0.375, but stays below the GNN-only rule (0.516 and 0.550; macro-F1 gap not significant) and below always-keep accuracy (0.500). H2 remains not supported.
+* The conformal-budget result reversed: c to d was +0.056 macro-F1 with the first model and is -0.075 (CI -0.140 to -0.004) here. Config d also used fewer calls (3.80 against 5.54), so it is not call-matched, unlike in the first run. The earlier gain did not replicate.
+* Model size and reasoning changed together, so their effects cannot be separated. The larger model also has weights that postdate T.
+* Label sensitivity (`scripts/label_sensitivity.py`): 2,459 of 4,170 downgrades are conflict-only; of 3,443 downgraded edges with a per-condition class, 2,004 are still P/LP for the condition at T. With per-condition labels the R-GCN adds +0.009 AUROC (CI +0.005 to +0.013) over neighbour counts for downgrades, unlike the variant-level result.
+* Case studies (`scripts/case_studies.py`): 12 MONDO areas, 18 evaluable tasks; the R-GCN never adds significantly over neighbour counts and is significantly worse in 3.

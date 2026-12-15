@@ -21,6 +21,7 @@ from pathlib import Path
 
 from openai import OpenAI
 
+from kggc.agent.spend import SpendLedger
 from kggc.agent.tools import TimeTTools, openai_tools, run_tool
 from kggc.utils import CACHE_DIR
 
@@ -50,11 +51,13 @@ class AgentConfig:
     )
     max_tool_calls: int = 6
     temperature: float = 0.0
-    max_tokens: int = 1500
+    max_tokens: int = int(os.environ.get("KGGC_LLM_MAX_TOKENS", "1500"))
     seed: int = 0
-    enable_thinking: bool = (
-        False  # Nemotron chat-template switch; off for all configs (cost, consistency)
-    )
+    # Nemotron chat-template switch; off by default (cost, consistency with the published M5 run)
+    enable_thinking: bool = os.environ.get("KGGC_LLM_THINKING", "0") == "1"
+
+
+TIMEOUT = float(os.environ.get("KGGC_LLM_TIMEOUT", "90"))
 
 
 class CachedLLM:
@@ -76,14 +79,22 @@ class CachedLLM:
         if wait > 0:
             time.sleep(wait)
 
-    def __init__(self, cfg: AgentConfig, cache_dir: Path | None = None) -> None:
+    def __init__(
+        self,
+        cfg: AgentConfig,
+        cache_dir: Path | None = None,
+        ledger: SpendLedger | None = None,
+    ) -> None:
         self.cfg = cfg
+        self.ledger = ledger
         self.dir = Path(cache_dir or CACHE_DIR / "llm")
         self.dir.mkdir(parents=True, exist_ok=True)
         key = os.environ.get(cfg.api_key_env)
         # short timeout, no hidden SDK retries: stalled requests fail fast and our loop retries
         self.client = (
-            OpenAI(base_url=cfg.base_url, api_key=key, timeout=90.0, max_retries=0) if key else None
+            OpenAI(base_url=cfg.base_url, api_key=key, timeout=TIMEOUT, max_retries=0)
+            if key
+            else None
         )
 
     def chat(
@@ -118,15 +129,23 @@ class CachedLLM:
             kw.update(tools=tools, tool_choice=tool_choice)
         for attempt in range(15):
             self._throttle()
+            held = 0.0
+            if self.ledger:  # raises SpendCapReached before anything is sent
+                held = self.ledger.reserve(len(blob), self.cfg.max_tokens)
             try:
                 r = self.client.chat.completions.create(**kw)
                 break
             except Exception as err:  # 429 rate limit, 503 overload, transient network errors
-                if attempt == 14:
-                    raise
                 status = getattr(err, "status_code", None)
+                if self.ledger:  # an HTTP error status was not billed; a timeout may have been
+                    self.ledger.release(held, billed_unknown=status is None)
+                # a bad request or a key problem will not fix itself
+                if attempt == 14 or status in (400, 401, 402, 403, 404):
+                    raise
                 # a rate-limit or overload pauses every thread for a minute
                 self._throttle(penalty=60.0 if status in (429, 503) else 2.0 ** min(attempt, 5))
+        if self.ledger:
+            self.ledger.settle(held, r.usage.prompt_tokens, r.usage.completion_tokens)
         m = r.choices[0].message
         out = {
             "content": m.content or "",
@@ -145,7 +164,8 @@ class CachedLLM:
 
 
 def parse_verdict(text: str) -> dict:
-    m = re.search(r"\{.*\}", text or "", re.S)
+    text = re.sub(r"<think>.*?</think>", "", text or "", flags=re.S)
+    m = re.search(r"\{.*\}", text, re.S)
     if not m:
         return {
             "verdict": "needs_review",

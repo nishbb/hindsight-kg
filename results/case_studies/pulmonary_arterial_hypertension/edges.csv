@@ -1,0 +1,470 @@
+variation_id,name,gene_symbol,condition_name,clnsig,review_status,consequence,label,latest_clnsig,gnn_rgcn,gnn_rgcn_set,gnn_verdict
+6515,NM_005905.6(SMAD9):c.606C>A (p.Cys202Ter),SMAD9,Primary pulmonary hypertension 2,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,1.1137176,plp,keep
+8797,NM_001204.7(BMPR2):c.218C>G (p.Ser73Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+8799,NM_001204.7(BMPR2):c.354T>G (p.Cys118Trp),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+8800,NM_001204.7(BMPR2):c.1040G>A (p.Cys347Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.073619,plp,keep
+8801,NM_001204.7(BMPR2):c.1454A>G (p.Asp485Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+8802,NM_001204.7(BMPR2):c.1471C>T (p.Arg491Trp),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+8804,NM_001204.7(BMPR2):c.507C>A (p.Cys169Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+8805,NM_001204.7(BMPR2):c.2617C>T (p.Arg873Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.5821924,plp,keep
+8806,NM_001204.7(BMPR2):c.1472G>A (p.Arg491Gln),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+8808,NM_001204.7(BMPR2):c.367T>C (p.Cys123Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.6382828,plp,keep
+8809,NM_001204.7(BMPR2):c.367T>A (p.Cys123Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+8810,NM_001204.7(BMPR2):c.994C>T (p.Arg332Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+8811,NM_001204.7(BMPR2):c.2696G>C (p.Arg899Pro),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+8817,"BMPR2, EX10DEL",BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,5.862331,plp,keep
+8818,"BMPR2, EX1-13DEL",BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+56967,NM_001753.5(CAV1):c.474del (p.Leu159fs),CAV1,Primary pulmonary hypertension 3,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,2.6203601,plp,keep
+56968,NM_001753.5(CAV1):c.473del (p.Pro158fs),CAV1,Primary pulmonary hypertension 3,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,2.790491,plp,keep
+56969,NM_005905.6(SMAD9):c.127A>G (p.Lys43Glu),SMAD9,Primary pulmonary hypertension 2,Pathogenic,no assertion criteria provided,missense,downgraded,Likely benign,3.2596896,plp,keep
+56970,NM_001127217.2(SMAD9):c.880C>T (p.Arg294Ter),SMAD9,Primary pulmonary hypertension 2,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.527045,plp,keep
+60480,NM_002246.3(KCNK3):c.289G>A (p.Gly97Arg),KCNK3,Primary pulmonary hypertension 4,Pathogenic,no assertion criteria provided,missense,downgraded,Conflicting classifications of pathogenicity,4.1831164,plp,keep
+60481,NM_002246.3(KCNK3):c.661G>C (p.Val221Leu),KCNK3,Primary pulmonary hypertension 4,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,6.448362,plp,keep
+60482,NM_002246.3(KCNK3):c.544G>A (p.Glu182Lys),KCNK3,Primary pulmonary hypertension 4,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.2123759,plp,keep
+60483,NM_002246.3(KCNK3):c.575A>G (p.Tyr192Cys),KCNK3,Primary pulmonary hypertension 4,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,6.448362,plp,keep
+128609,NM_001753.5(CAV1):c.401_402delinsA (p.Ile134fs),CAV1,Primary pulmonary hypertension 3,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,3.1033561,plp,keep
+212811,NM_001204.7(BMPR2):c.1128+1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic,7.099899,plp,keep
+212813,NM_001204.7(BMPR2):c.1426_1450del (p.Leu476fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+212815,NM_001204.7(BMPR2):c.853-2A>G,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic,7.099899,plp,keep
+212816,NM_001204.7(BMPR2):c.295T>C (p.Cys99Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,downgraded,Conflicting classifications of pathogenicity,3.6382828,plp,keep
+212817,NM_001204.7(BMPR2):c.377A>G (p.Asn126Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,3.266553,plp,keep
+222513,NM_001204.7(BMPR2):c.439C>T (p.Arg147Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, multiple submitters, no conflicts",nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+222514,NM_001204.7(BMPR2):c.1276G>C (p.Gly426Arg),BMPR2,Primary pulmonary hypertension,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+228348,NM_001451.2(FOXF1):c.(?_15)_(*58_?)del,FOXF1,Idiopathic and/or familial pulmonary arterial hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,-5.8509507,blb,downgrade
+228460,NM_001204.7(BMPR2):c.901T>C (p.Ser301Pro),BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,upgraded,Pathogenic,3.6382828,plp,upgrade
+238628,NM_001204.7(BMPR2):c.1125_1128+16del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+264650,NM_001204.7(BMPR2):c.16C>T (p.Gln6Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+264651,NM_001204.7(BMPR2):c.1277-10_1277-9insGGG,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.7897621,plp,keep
+264652,NM_001204.7(BMPR2):c.1443_1445del (p.Glu481del),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,inframe_indel,stable_pathogenic,Pathogenic,4.4506392,plp,keep
+264653,NM_001204.7(BMPR2):c.1469C>T (p.Ala490Val),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+264654,NM_001204.6(BMPR2):c.248-329_418+6029del,BMPR2,Primary pulmonary hypertension,Likely pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,2.5450902,plp,keep
+264655,NM_001204.7(BMPR2):c.172_173AT[3] (p.Leu59fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+265619,NM_001204.7(BMPR2):c.1789C>T (p.Arg597Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+280019,NM_001204.7(BMPR2):c.637C>T (p.Arg213Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+280837,NM_001204.7(BMPR2):c.1128+1G>C,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, multiple submitters, no conflicts",splice_site,stable_pathogenic,Pathogenic,5.92082,plp,keep
+311816,NM_005905.6(SMAD9):c.*3562_*3563CA[6],SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-8.891746,blb,keep
+311819,NM_005905.6(SMAD9):c.*3558_*3563del,SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-6.9141,blb,keep
+311823,NM_005905.6(SMAD9):c.*3542_*3543TA[9],SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-8.903046,blb,keep
+311846,NM_005905.6(SMAD9):c.*2202del,SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-8.891746,blb,keep
+311894,NM_001127217.2(SMAD9):c.1117G>A (p.Val373Ile),SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,-0.5882555,empty,needs_review
+311913,NM_005905.6(SMAD9):c.-258_-256TGC[1],SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-3.7838607,blb,keep
+311918,NM_005905.6(SMAD9):c.-285_-283CGC[10],SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-2.0512943,blb,keep
+311920,NM_005905.6(SMAD9):c.-285_-283CGC[7],SMAD9,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-5.716207,blb,keep
+333616,NM_001204.7(BMPR2):c.-1114A>C,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,0.35144365,empty,needs_review
+333619,NM_001204.7(BMPR2):c.-933G>A,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,0.2525898,empty,needs_review
+333623,NM_001204.7(BMPR2):c.-922C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-1.0426443,blb,keep
+333624,NM_001204.7(BMPR2):c.-871G>A,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,0.2525898,empty,needs_review
+333625,NM_001204.7(BMPR2):c.-837G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-0.7138856,blb,keep
+333626,NM_001204.7(BMPR2):c.-753C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,0.35144365,empty,needs_review
+333628,NM_001204.7(BMPR2):c.-702C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-0.7138856,blb,keep
+333630,NM_001204.7(BMPR2):c.-594A>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,0.35144365,empty,needs_review
+333631,NM_001204.7(BMPR2):c.-575A>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-1.0426443,blb,keep
+333632,NM_001204.7(BMPR2):c.-407G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-1.0125028,blb,keep
+333637,NM_001204.7(BMPR2):c.-70G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr5,stable_vus,Uncertain significance,-1.0426443,blb,keep
+333645,NM_001204.7(BMPR2):c.1481C>T (p.Ala494Val),BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,3.073619,plp,upgrade
+333654,NM_001204.7(BMPR2):c.*77A>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333658,NM_001204.7(BMPR2):c.*241C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333661,NM_001204.7(BMPR2):c.*454G>A,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333662,NM_001204.7(BMPR2):c.*686C>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333663,NM_001204.7(BMPR2):c.*700T>C,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333671,NM_001204.7(BMPR2):c.*1401C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333675,NM_001204.7(BMPR2):c.*2035C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333677,NM_001204.7(BMPR2):c.*2491T>C,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333681,NM_001204.7(BMPR2):c.*2854T>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.338349,blb,keep
+333689,NM_001204.7(BMPR2):c.*3354G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333691,NM_001204.7(BMPR2):c.*3498dup,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-0.7084003,blb,keep
+333692,NM_001204.7(BMPR2):c.*3554C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.7006855,blb,keep
+333699,NM_001204.7(BMPR2):c.*4821G>C,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.7006855,blb,keep
+333702,NM_001204.7(BMPR2):c.*5038T>A,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.338349,blb,keep
+333706,NM_001204.7(BMPR2):c.*5154C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333707,NM_001204.7(BMPR2):c.*5198A>C,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333710,NM_001204.7(BMPR2):c.*5408G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+333711,NM_001204.7(BMPR2):c.*5522C>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.7006855,blb,keep
+333712,NM_001204.7(BMPR2):c.*5624A>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.608352,blb,keep
+333720,NM_001204.7(BMPR2):c.*6505C>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.338349,blb,keep
+333724,NM_001204.7(BMPR2):c.*7080G>A,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-4.338349,blb,keep
+333729,NM_001204.7(BMPR2):c.*7505T>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-1.701033,blb,keep
+333730,NM_001204.7(BMPR2):c.*7750G>T,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",utr3,stable_vus,Uncertain significance,-3.86062,blb,keep
+409826,NM_001204.7(BMPR2):c.961C>T (p.Arg321Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+409829,NM_001204.7(BMPR2):c.968-5A>G,BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",intronic,upgraded,Pathogenic,0.6892373,empty,needs_review
+417478,NM_001204.6(BMPR2):c.77-?_418+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425667,NC_000002.12:g.202249539_202474756del225218,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425668,NM_001204.7(BMPR2):c.-947_-946delinsAT,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,utr5,stable_pathogenic,Pathogenic,2.3515096,plp,keep
+425669,NM_001204.6(BMPR2):c.(?_-540)_(76+1_77-1)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+425670,NM_001204.6(BMPR2):c.(?_-540)_(*1_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+425671,NM_001204.6(BMPR2):c.(?_-1)_(76+1_77-1)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+425672,NM_001204.6(BMPR2):c.(?_-1)_(418+1_419-1)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+425673,NM_001204.6(BMPR2):c.(?_-1)_(529+1_530-1)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425674,NM_001204.6(BMPR2):c.(?_-1)_(1128+1_1129-1)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425675,NM_001204.6(BMPR2):c.(?_-1)_(*1_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425676,NM_001204.7(BMPR2):c.9dup (p.Ser4fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425677,NM_001204.7(BMPR2):c.16_20del (p.Gln6fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425678,NM_001204.7(BMPR2):c.21del (p.Trp9fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425679,NM_001204.7(BMPR2):c.21_29delinsA (p.Pro8fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425680,NM_001204.7(BMPR2):c.27G>A (p.Trp9Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425681,NM_001204.7(BMPR2):c.28C>T (p.Arg10Trp),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425682,NM_001204.7(BMPR2):c.38G>A (p.Trp13Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425683,NM_001204.7(BMPR2):c.39G>A (p.Trp13Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425684,NM_001204.7(BMPR2):c.47G>A (p.Trp16Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425685,NM_001204.7(BMPR2):c.48G>A (p.Trp16Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425686,NM_001204.6(BMPR2):c.51_814del (p.I18Hfs*25),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425687,NM_001204.7(BMPR2):c.71C>A (p.Ala24Glu),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425688,NM_001204.7(BMPR2):c.76+1G>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.577711,plp,keep
+425689,NM_001204.7(BMPR2):c.76+2T>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.7658467,plp,keep
+425690,NM_001204.7(BMPR2):c.76+5G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,0.25361025,empty,needs_review
+425691,NM_001204.7(BMPR2):c.77-35_86del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,2.5450902,plp,keep
+425692,NM_001204.7(BMPR2):c.77-1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.7658467,plp,keep
+425693,NM_001204.6(BMPR2):c.77-?_247+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,4.8755174,plp,keep
+425694,NM_001204.6(BMPR2):c.77-?_418+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,4.8755174,plp,keep
+425695,NM_001204.6(BMPR2):c.77-?_621+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425696,NM_001204.6(BMPR2):c.77-?_967+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,4.8755174,plp,keep
+425697,NM_001204.6(BMPR2):c.77-?_1276+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425698,NM_001204.6(BMPR2):c.(76+1_77-1)_(*1_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+425699,NM_001204.7(BMPR2):c.82C>T (p.Gln28Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425700,NM_001204.7(BMPR2):c.88C>T (p.Gln30Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425701,NM_001204.7(BMPR2):c.91G>T (p.Glu31Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425702,NM_001204.7(BMPR2):c.100T>C (p.Cys34Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425703,NM_001204.7(BMPR2):c.103del (p.Ala35fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425704,NM_001204.7(BMPR2):c.116del (p.Pro39fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425705,NM_001204.7(BMPR2):c.124C>T (p.Gln42Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425706,NM_001204.7(BMPR2):c.125A>G (p.Gln42Arg),BMPR2,Pulmonary arterial hypertension associated with congenital heart disease,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,4.0043383,plp,keep
+425707,NM_001204.7(BMPR2):c.140G>A (p.Gly47Asp),BMPR2,Pulmonary arterial hypertension associated with congenital heart disease,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,4.0043383,plp,keep
+425708,NM_001204.7(BMPR2):c.152_153TC[2] (p.Ser52_His53insTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.842247,plp,keep
+425709,NM_001204.7(BMPR2):c.168del (p.Thr57fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425710,NM_001204.7(BMPR2):c.178T>C (p.Cys60Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.6382828,plp,keep
+425711,NM_001204.7(BMPR2):c.178T>G (p.Cys60Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425712,NM_001204.7(BMPR2):c.179G>A (p.Cys60Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425713,NM_001204.7(BMPR2):c.186_187insTACC (p.Gly63fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425714,NM_001204.7(BMPR2):c.189_207delinsGGAGCATAATCAAA (p.Ser64fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425715,NM_001204.7(BMPR2):c.189_209del (p.Ser64_Trp70del),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,inframe_indel,stable_pathogenic,Pathogenic,4.085001,plp,keep
+425716,NM_001204.7(BMPR2):c.196T>C (p.Cys66Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.6382828,plp,keep
+425717,NM_001204.7(BMPR2):c.196T>G (p.Cys66Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425718,NM_001204.7(BMPR2):c.197G>A (p.Cys66Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425719,NM_001204.7(BMPR2):c.200A>G (p.Tyr67Cys),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425720,NM_001204.7(BMPR2):c.200dup (p.Tyr67Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.422854,plp,keep
+425721,NM_001204.7(BMPR2):c.201T>G (p.Tyr67Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425722,NM_001204.7(BMPR2):c.203G>A (p.Gly68Asp),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425723,NM_001204.7(BMPR2):c.236_238delinsAAAAGGGGACA (p.Leu79fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425724,NM_001204.7(BMPR2):c.237del (p.Leu79_Val80insTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.522632,plp,keep
+425725,NM_001204.7(BMPR2):c.240_241insT (p.Lys81Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Likely pathogenic,5.9958386,plp,keep
+425726,NM_001204.7(BMPR2):c.244C>T (p.Gln82Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425728,NM_001204.7(BMPR2):c.246dup (p.Gly83fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425729,NM_001204.7(BMPR2):c.247G>A (p.Gly83Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425730,NM_001204.7(BMPR2):c.247+1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Likely pathogenic,6.577711,plp,keep
+425731,NM_001204.7(BMPR2):c.247+1_247+7del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Likely pathogenic,6.4487305,plp,keep
+425732,NM_001204.7(BMPR2):c.247+2del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Likely pathogenic,6.4487305,plp,keep
+425733,NM_001204.7(BMPR2):c.247+6T>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,0.25361025,empty,needs_review
+425734,NM_001204.7(BMPR2):c.248-592_413delinsGTAAAGTA,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,2.7560744,plp,keep
+425735,NM_001204.7(BMPR2):c.248-5_248delinsAC,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,2.5450902,plp,keep
+425736,NM_001204.7(BMPR2):c.248-3T>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,0.22650768,empty,needs_review
+425737,NM_001204.7(BMPR2):c.248-2A>G,BMPR2,Primary pulmonary hypertension,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Likely pathogenic,7.099899,plp,keep
+425738,NM_001204.7(BMPR2):c.248-1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,5.92082,plp,keep
+425739,NM_001204.6(BMPR2):c.248-?_418+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425740,NM_001204.6(BMPR2):c.248-?_418+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.7793984,plp,keep
+425741,NM_001204.7(BMPR2):c.248G>A (p.Gly83Glu),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.2291512,plp,keep
+425742,NM_001204.7(BMPR2):c.250T>C (p.Cys84Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425743,NM_001204.7(BMPR2):c.250T>G (p.Cys84Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425744,NM_001204.7(BMPR2):c.251G>T (p.Cys84Phe),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425745,NM_001204.7(BMPR2):c.255G>A (p.Trp85Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425746,NM_001204.7(BMPR2):c.260dup (p.His87fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425747,NM_001204.7(BMPR2):c.266G>C (p.Gly89Ala),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.266553,plp,upgrade
+425748,NM_001204.7(BMPR2):c.274C>T (p.Gln92Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425749,NM_001204.7(BMPR2):c.277dup (p.Glu93fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425750,NM_001204.7(BMPR2):c.280T>C (p.Cys94Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.6382828,plp,keep
+425751,NM_001204.7(BMPR2):c.280T>G (p.Cys94Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425752,NM_001204.7(BMPR2):c.292G>A (p.Glu98Lys),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.2291512,plp,upgrade
+425753,NM_001204.7(BMPR2):c.292G>T (p.Glu98Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425754,NM_001204.7(BMPR2):c.296G>A (p.Cys99Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425755,NM_001204.7(BMPR2):c.296G>T (p.Cys99Phe),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425756,NM_001204.7(BMPR2):c.304A>G (p.Thr102Ala),BMPR2,Pulmonary arterial hypertension associated with congenital heart disease,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.0639787,plp,keep
+425757,NM_001204.7(BMPR2):c.319T>C (p.Ser107Pro),BMPR2,Pulmonary arterial hypertension associated with congenital heart disease,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,2.7108107,plp,keep
+425758,NM_001204.7(BMPR2):c.320C>G (p.Ser107Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425759,NM_001204.7(BMPR2):c.338A>G (p.Tyr113Cys),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425760,NM_001204.7(BMPR2):c.338dup (p.Tyr113Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.522632,plp,keep
+425761,NM_001204.7(BMPR2):c.339C>A (p.Tyr113Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425762,NM_001204.7(BMPR2):c.339C>G (p.Tyr113Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425763,NM_001204.7(BMPR2):c.339_340insAA (p.Arg114fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425764,NM_001204.7(BMPR2):c.345_346del (p.Phe115fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425765,NM_001204.7(BMPR2):c.349T>C (p.Cys117Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425766,NM_001204.7(BMPR2):c.350G>A (p.Cys117Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,3.2291512,plp,keep
+425767,NM_001204.7(BMPR2):c.350G>C (p.Cys117Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425768,NM_001204.7(BMPR2):c.353G>A (p.Cys118Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.2291512,plp,keep
+425769,NM_001204.7(BMPR2):c.353del (p.Cys118fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425770,NM_001204.7(BMPR2):c.354_355delinsAG (p.Cys118_Ser119delinsTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.842247,plp,keep
+425771,NM_001204.7(BMPR2):c.355del (p.Ser119fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425772,NM_001204.7(BMPR2):c.357_358CA[1] (p.Thr120fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425773,NM_001204.7(BMPR2):c.370A>G (p.Asn124Asp),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425774,NM_001204.7(BMPR2):c.371dup (p.Asn124fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425775,NM_001204.7(BMPR2):c.399del (p.Pro134fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425776,NM_001204.7(BMPR2):c.405_406CA[1] (p.Thr136fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425777,NM_001204.7(BMPR2):c.408_412del (p.Pro138fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425778,NM_001204.7(BMPR2):c.418+1G>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.64337,plp,keep
+425779,NM_001204.7(BMPR2):c.418+2_418+4delinsGAG,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.3267126,plp,keep
+425780,NM_001204.7(BMPR2):c.418+3A>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,0.6892373,empty,needs_review
+425781,NM_001204.7(BMPR2):c.418+5G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.2800796,plp,keep
+425782,NM_001204.7(BMPR2):c.418+5_418+8del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,2.5450902,plp,keep
+425783,NM_001204.7(BMPR2):c.419-10T>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,downgraded,Uncertain significance,0.22650768,empty,needs_review
+425784,NM_001204.6(BMPR2):c.419-?_529+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425785,NM_001204.6(BMPR2):c.419-?_621+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+425786,NM_001204.6(BMPR2):c.419-?_967+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+425787,NM_001204.6(BMPR2):c.419-?_1128+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.9757013,plp,keep
+425788,NM_001204.6(BMPR2):c.419-?_1413+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+425789,NM_001204.6(BMPR2):c.(418+1_419-1)_(*1_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425790,NM_001204.7(BMPR2):c.420_421insG (p.Pro141fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425791,NM_001204.7(BMPR2):c.435del (p.Phe145fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425792,NM_001204.7(BMPR2):c.449dup (p.Ile151fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425793,NM_001204.7(BMPR2):c.461C>G (p.Ala154Gly),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.6382828,plp,upgrade
+425794,NM_001204.7(BMPR2):c.482T>A (p.Leu161Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425795,NM_001204.7(BMPR2):c.498del (p.Ala167fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425796,NM_001204.7(BMPR2):c.503dup (p.Leu168fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425797,NM_001204.7(BMPR2):c.507_510delinsAAA (p.Cys169_Phe170delinsTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.9958386,plp,keep
+425798,NM_001204.7(BMPR2):c.516C>G (p.Tyr172Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425799,NM_001204.7(BMPR2):c.528del (p.Gly177fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425800,NM_001204.7(BMPR2):c.529+2T>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,downgraded,Uncertain significance,7.099899,plp,keep
+425801,NM_001204.6(BMPR2):c.530-?_621+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425802,NM_001204.6(BMPR2):c.530-?_967+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,7.3175206,plp,keep
+425803,NM_001204.7(BMPR2):c.541C>T (p.Gln181Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425804,NM_001204.7(BMPR2):c.551_573del (p.His184fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425805,NM_001204.7(BMPR2):c.556A>G (p.Met186Val),BMPR2,Pulmonary arterial hypertension associated with congenital heart disease,Pathogenic,no assertion criteria provided,start_lost,stable_pathogenic,Pathogenic,4.561317,plp,keep
+425806,NM_001204.7(BMPR2):c.608_609del (p.Leu203fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425807,NM_001204.7(BMPR2):c.612del (p.Lys204fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425808,NM_001204.6(BMPR2):c.622-?_852+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+425809,NM_001204.6(BMPR2):c.622-?_967+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425810,NM_001204.7(BMPR2):c.642T>G (p.Tyr214Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425811,NM_001204.7(BMPR2):c.659dup (p.Ser221fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425812,NM_001204.7(BMPR2):c.664_665delinsAAGG (p.Leu222fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425813,NM_001204.7(BMPR2):c.673_679del (p.Arg225fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425814,NM_001204.7(BMPR2):c.689_690del (p.Lys230fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425815,NM_001204.7(BMPR2):c.690A>T (p.Lys230Asn),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425816,NM_001204.7(BMPR2):c.690_691delinsT (p.Lys230fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425817,NM_001204.7(BMPR2):c.727G>A (p.Glu243Lys),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.2291512,plp,keep
+425818,NM_001204.7(BMPR2):c.727G>C (p.Glu243Gln),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425819,NM_001204.7(BMPR2):c.727G>T (p.Glu243Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425820,NM_001204.7(BMPR2):c.775del (p.Arg259fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425821,NM_001204.7(BMPR2):c.780_781TA[1] (p.Ile261fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425822,NM_001204.7(BMPR2):c.786dup (p.Gly263fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425823,NM_001204.7(BMPR2):c.790del (p.Asp264fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425824,NM_001204.7(BMPR2):c.794A>G (p.Glu265Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425825,NM_001204.7(BMPR2):c.795_796delinsTT (p.Glu265_Arg266delinsAspTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.9958386,plp,keep
+425826,NM_001204.7(BMPR2):c.794_795AG[1] (p.Arg266fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425827,NM_001204.7(BMPR2):c.802dup (p.Thr268fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425828,NM_001204.7(BMPR2):c.804del (p.Ala269fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425829,NM_001204.7(BMPR2):c.818T>G (p.Met273Arg),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.6382828,plp,upgrade
+425830,NM_001204.7(BMPR2):c.830T>C (p.Leu277Pro),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425831,NM_001204.7(BMPR2):c.852+1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.64337,plp,keep
+425832,NM_001204.7(BMPR2):c.852+1G>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,7.099899,plp,keep
+425833,NM_001204.7(BMPR2):c.853-1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,7.099899,plp,keep
+425834,NM_001204.7(BMPR2):c.853-1G>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.7658467,plp,keep
+425835,NM_001204.6(BMPR2):c.853-?_967+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.9757013,plp,keep
+425836,NM_001204.7(BMPR2):c.855del (p.Ser286fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425837,NM_001204.7(BMPR2):c.860T>A (p.Leu287Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425838,NM_001204.7(BMPR2):c.872T>G (p.Leu291Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425839,NM_001204.7(BMPR2):c.872del (p.Tyr290_Leu291insTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.9958386,plp,keep
+425840,NM_001204.7(BMPR2):c.893G>A (p.Trp298Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425841,NM_001204.7(BMPR2):c.894_895dup (p.Val299fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425842,NM_001204.7(BMPR2):c.908G>A (p.Arg303His),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.073619,plp,keep
+425843,NM_001204.7(BMPR2):c.928A>T (p.Arg310Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425844,NM_001204.7(BMPR2):c.932G>A (p.Gly311Glu),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.2291512,plp,keep
+425845,NM_001204.7(BMPR2):c.937G>C (p.Ala313Pro),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.6382828,plp,keep
+425846,NM_001204.7(BMPR2):c.954A>C (p.Glu318Asp),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.073619,plp,upgrade
+425847,NM_001204.7(BMPR2):c.961del (p.Arg321fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425848,NM_001204.7(BMPR2):c.967+2T>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.577711,plp,keep
+425849,NM_001204.7(BMPR2):c.967+4del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,2.1494107,plp,keep
+425850,NM_001204.7(BMPR2):c.967+5G>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,0.25361025,empty,needs_review
+425851,NM_001204.7(BMPR2):c.967+5G>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.1273054,plp,keep
+425852,NM_001204.7(BMPR2):c.968-3C>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,downgraded,Uncertain significance,1.2800796,plp,keep
+425853,NM_001204.7(BMPR2):c.968-2A>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.7658467,plp,keep
+425854,NM_001204.7(BMPR2):c.968-1G>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.64337,plp,keep
+425855,NM_001204.6(BMPR2):c.968-?_1128+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+425856,NM_001204.6(BMPR2):c.968-?_1276+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425857,NM_001204.6(BMPR2):c.968-?_1413+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.6635466,plp,keep
+425858,NM_001204.7(BMPR2):c.969dup (p.His324fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425859,NM_001204.7(BMPR2):c.980del (p.Pro327fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425860,NM_001204.7(BMPR2):c.992A>G (p.His331Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.6382828,plp,keep
+425861,NM_001204.7(BMPR2):c.1001T>G (p.Leu334Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425862,NM_001204.7(BMPR2):c.1011_1015del (p.Arg337fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425863,NM_001204.7(BMPR2):c.1016T>A (p.Val339Asp),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.2291512,plp,keep
+425864,NM_001204.7(BMPR2):c.1019T>C (p.Leu340Pro),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425865,NM_001204.7(BMPR2):c.1039T>C (p.Cys347Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.2291512,plp,keep
+425866,NM_001204.7(BMPR2):c.1044del (p.Ile349fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425867,NM_001204.7(BMPR2):c.1060del (p.Leu354fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425868,NM_001204.7(BMPR2):c.1066A>T (p.Met356Leu),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,2.3406055,plp,upgrade
+425869,NM_001204.7(BMPR2):c.1076del (p.Thr359fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425870,NM_001204.7(BMPR2):c.1093_1098delinsG (p.Arg365fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425871,NM_001204.7(BMPR2):c.1097del (p.Pro366fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425872,NM_001204.7(BMPR2):c.1101_1105del (p.Glu368fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425873,NM_001204.7(BMPR2):c.1113dup (p.Ala372fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425874,NM_001204.7(BMPR2):c.1117G>C (p.Ala373Pro),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,2.3406055,plp,upgrade
+425876,NM_001204.7(BMPR2):c.1126G>T (p.Glu376Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425877,NM_001204.7(BMPR2):c.1128+1G>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.64337,plp,keep
+425878,NM_001204.7(BMPR2):c.1129-3C>G,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",intronic,stable_pathogenic,Pathogenic,0.25361025,empty,needs_review
+425879,NM_001204.7(BMPR2):c.1129-1_1129dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.4487305,plp,keep
+425880,NM_001204.7(BMPR2):c.1141dup (p.Arg381fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425881,NM_001204.7(BMPR2):c.1146T>G (p.Tyr382Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425882,NM_001204.7(BMPR2):c.1151C>T (p.Ala384Val),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425883,NM_001204.7(BMPR2):c.1156G>A (p.Glu386Lys),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425884,NM_001204.7(BMPR2):c.1156G>C (p.Glu386Gln),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425885,NM_001204.7(BMPR2):c.1157A>C (p.Glu386Ala),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.2291512,plp,keep
+425886,NM_001204.7(BMPR2):c.1157A>G (p.Glu386Gly),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.266553,plp,keep
+425887,NM_001204.7(BMPR2):c.1157A>T (p.Glu386Val),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425888,NM_001204.7(BMPR2):c.1171G>A (p.Ala391Thr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425889,NM_001204.7(BMPR2):c.1175T>C (p.Val392Ala),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,2.3406055,plp,keep
+425890,NM_001204.7(BMPR2):c.1189_1190TG[1] (p.Cys397_Glu398delinsTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.4826474,plp,keep
+425891,NM_001204.7(BMPR2):c.1196C>G (p.Ser399Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425892,NM_001204.7(BMPR2):c.1202T>C (p.Leu401Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.6382828,plp,keep
+425893,NM_001204.7(BMPR2):c.1207C>T (p.Gln403Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425894,NM_001204.7(BMPR2):c.1214del (p.Asp405fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425895,NM_001204.7(BMPR2):c.1220A>C (p.Tyr407Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.6382828,plp,keep
+425896,NM_001204.7(BMPR2):c.1221T>G (p.Tyr407Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425897,NM_001204.7(BMPR2):c.1228G>A (p.Gly410Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425898,NM_001204.7(BMPR2):c.1241G>A (p.Trp414Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.788276,plp,keep
+425899,NM_001204.7(BMPR2):c.1243G>T (p.Glu415Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425900,NM_001204.7(BMPR2):c.1243_1244GA[3] (p.Ile416fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425901,NM_001204.7(BMPR2):c.1246_1247insG (p.Ile416fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425902,NM_001204.7(BMPR2):c.1247_1250delinsGA (p.Ile416fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425903,NM_001204.7(BMPR2):c.1248del (p.Phe417fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425904,NM_001204.7(BMPR2):c.1250_1253del (p.Ile416_Phe417insTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,5.9958386,plp,keep
+425905,NM_001204.7(BMPR2):c.1257A>T (p.Arg419Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,2.3406055,plp,keep
+425906,NM_001204.7(BMPR2):c.1258T>C (p.Cys420Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425907,NM_001204.7(BMPR2):c.1259G>A (p.Cys420Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,3.073619,plp,keep
+425908,NM_001204.7(BMPR2):c.1268dup (p.Phe424fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425909,NM_001204.7(BMPR2):c.1271_1276delinsCGGAGA (p.Phe424_Gly426delinsSerGluArg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,inframe_indel,stable_pathogenic,Pathogenic,3.720914,plp,keep
+425910,NM_001204.7(BMPR2):c.1274dup (p.Gly426fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425912,NM_001204.7(BMPR2):c.1276+3A>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,0.25361025,empty,needs_review
+425913,NM_001204.7(BMPR2):c.1276+3A>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,0.22650768,empty,needs_review
+425914,NM_001204.7(BMPR2):c.1276+4A>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Likely pathogenic,0.6892373,empty,needs_review
+425915,NM_001204.6(BMPR2):c.1277-289_1413+4737del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.5376127,plp,keep
+425916,NM_001204.7(BMPR2):c.1277-9A>C,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,downgraded,Uncertain significance,1.2800796,plp,keep
+425917,NM_001204.7(BMPR2):c.1277-9A>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,0.22650768,empty,needs_review
+425918,NM_001204.7(BMPR2):c.1277-8A>G,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,0.25361025,empty,needs_review
+425919,NM_001204.6(BMPR2):c.1277-?_1413+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+425920,NM_001204.6(BMPR2):c.1277-?_1413+?dup,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,other,stable_pathogenic,Pathogenic,5.492643,plp,keep
+425921,NM_001204.6(BMPR2):c.1279delG (p.E427Nfs*47),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425922,NM_001204.7(BMPR2):c.1285_1286insGGATT (p.Val429fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425923,NM_001204.7(BMPR2):c.1285_1292GTACCAGA[1] (p.Glu431fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425924,NM_001204.7(BMPR2):c.1296C>G (p.Tyr432Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425925,NM_001204.7(BMPR2):c.1309_1312CAGA[1] (p.Thr438fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425926,NM_001204.7(BMPR2):c.1346T>G (p.Met449Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,2.3406055,plp,keep
+425927,NM_001204.7(BMPR2):c.1348C>T (p.Gln450Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425928,NM_001204.7(BMPR2):c.1366delinsCA (p.Glu456fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425929,NM_001204.7(BMPR2):c.1371del (p.Lys457fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425930,NM_001204.7(BMPR2):c.1371dup (p.Gln458fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425931,NM_001204.7(BMPR2):c.1374_1375GA[1] (p.Arg459fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425932,NM_001204.7(BMPR2):c.1387_1388insA (p.Pro463fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425933,NM_001204.7(BMPR2):c.1389dup (p.Glu464fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425934,NM_001204.7(BMPR2):c.1392del (p.Ala465fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425935,NM_001204.7(BMPR2):c.1397G>A (p.Trp466Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425936,NM_001204.7(BMPR2):c.1401del (p.Glu468fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425937,NM_001204.7(BMPR2):c.1402G>T (p.Glu468Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425938,NM_001204.7(BMPR2):c.1413+1G>A,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,7.099899,plp,keep
+425939,NM_001204.7(BMPR2):c.1413+3A>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,stable_pathogenic,Pathogenic,1.1273054,plp,keep
+425940,NM_001204.7(BMPR2):c.1414-2A>T,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,splice_site,stable_pathogenic,Pathogenic,6.7658467,plp,keep
+425941,NM_001204.6(BMPR2):c.1414-?_2866+?del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,5.862331,plp,keep
+425942,NM_001204.6(BMPR2):c.(1413+1_1414-1)_(*1_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,structural_or_other,stable_pathogenic,Pathogenic,5.862331,plp,keep
+425943,NM_001204.7(BMPR2):c.1424C>A (p.Ser475Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425944,NM_001204.7(BMPR2):c.1427del (p.Leu476fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425945,NM_001204.7(BMPR2):c.1441G>T (p.Glu481Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425947,NM_001204.7(BMPR2):c.1451G>A (p.Trp484Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425948,NM_001204.7(BMPR2):c.1453G>A (p.Asp485Asn),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.266553,plp,keep
+425949,NM_001204.7(BMPR2):c.1456C>T (p.Gln486Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425950,NM_001204.7(BMPR2):c.1460A>T (p.Asp487Val),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425951,NM_001204.7(BMPR2):c.1477dup (p.Thr493fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425952,NM_001204.7(BMPR2):c.1483C>T (p.Gln495Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425953,NM_001204.7(BMPR2):c.1486T>C (p.Cys496Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425954,NM_001204.7(BMPR2):c.1487G>A (p.Cys496Tyr),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Pathogenic/Likely pathogenic,3.073619,plp,keep
+425955,NM_001204.7(BMPR2):c.1516A>G (p.Met506Val),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.6382828,plp,upgrade
+425956,NM_001204.7(BMPR2):c.1523G>A (p.Trp508Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+425957,NM_001204.7(BMPR2):c.1525G>T (p.Glu509Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425958,NM_001204.7(BMPR2):c.1535A>C (p.Lys512Thr),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.6382828,plp,keep
+425959,NM_001204.7(BMPR2):c.1557T>A (p.Asn519Lys),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+425960,NM_001204.7(BMPR2):c.1585del (p.Arg529fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425961,NM_001204.7(BMPR2):c.1587-7_1587-4del,BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,intronic,downgraded,Likely benign,1.7897621,plp,keep
+425962,NM_001204.7(BMPR2):c.1598A>G (p.His533Arg),BMPR2,Primary pulmonary hypertension,Uncertain significance,no assertion criteria provided,missense,stable_vus,Uncertain significance,3.6382828,plp,upgrade
+425963,NM_001204.7(BMPR2):c.1629T>G (p.Tyr543Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425964,NM_001204.7(BMPR2):c.1687G>A (p.Val563Met),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Conflicting classifications of pathogenicity,3.6382828,plp,keep
+425965,NM_001204.7(BMPR2):c.1750C>T (p.Arg584Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425967,NM_001204.7(BMPR2):c.1771C>T (p.Arg591Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic/Likely pathogenic,6.1678863,plp,keep
+425968,NM_001204.7(BMPR2):c.1954_1955dup (p.Val654fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425969,NM_001204.7(BMPR2):c.1968dup (p.Gln657fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425970,NM_001204.7(BMPR2):c.1969C>T (p.Gln657Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+425971,NM_001204.7(BMPR2):c.1978G>T (p.Glu660Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.489957,plp,keep
+425972,NM_001204.7(BMPR2):c.1981G>T (p.Glu661Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Likely pathogenic,6.1678863,plp,keep
+425973,NM_001204.7(BMPR2):c.2009del (p.Pro670fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425974,NM_001204.7(BMPR2):c.2124C>G (p.Tyr708Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+425975,NM_001204.7(BMPR2):c.2128del (p.Leu710fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+425976,NM_001204.7(BMPR2):c.2286del (p.Asn764fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425977,NM_001204.7(BMPR2):c.2291dup (p.Asn764fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425979,NM_001204.7(BMPR2):c.2297del (p.Thr766fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425980,NM_001204.7(BMPR2):c.2303_2309del (p.Glu768fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425981,NM_001204.7(BMPR2):c.2308del (p.Arg770fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425982,NM_001204.7(BMPR2):c.2386del (p.Ala796fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425983,NM_001204.7(BMPR2):c.2407_2408insTG (p.Thr803fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425984,NM_001204.7(BMPR2):c.2410_2413del (p.Val804fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425985,NM_001204.7(BMPR2):c.2413dup (p.Thr805fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425986,NM_001204.7(BMPR2):c.2440_2441CA[1] (p.His814fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425987,NM_001204.7(BMPR2):c.2444_2445GT[3] (p.Asn817fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425988,NM_001204.7(BMPR2):c.2484del (p.Thr829fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425989,NM_001204.7(BMPR2):c.2503dup (p.Thr835fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425990,NM_001204.7(BMPR2):c.2503_2506del (p.Thr835fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425991,NM_001204.7(BMPR2):c.2504del (p.Thr835fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+425992,NM_001204.7(BMPR2):c.2506_2522del (p.Thr835_Thr836insTer),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.422854,plp,keep
+425993,NM_001204.7(BMPR2):c.2519_2520CA[3] (p.Arg842fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,7.113605,plp,keep
+425994,NM_001204.7(BMPR2):c.2527del (p.Ala843fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+425995,NM_001204.7(BMPR2):c.2533G>T (p.Glu845Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.788276,plp,keep
+425996,NM_001204.7(BMPR2):c.2580del (p.Asn861fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
+425997,NM_001204.7(BMPR2):c.2588G>A (p.Ser863Asn),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.3406055,plp,keep
+425998,NM_001204.7(BMPR2):c.2609del (p.Leu870fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.533624,plp,keep
+426000,NM_001204.7(BMPR2):c.2620G>T (p.Glu874Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+426001,NM_001204.7(BMPR2):c.2626C>T (p.Gln876Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+426002,NM_001204.7(BMPR2):c.2668del (p.Arg890fs),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+426003,NM_001204.7(BMPR2):c.2708A>G (p.Asn903Ser),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Uncertain significance,3.6382828,plp,keep
+426004,NM_001204.7(BMPR2):c.2730T>A (p.Cys910Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,7.191203,plp,keep
+426005,NM_001204.7(BMPR2):c.2737C>T (p.Gln913Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+426006,NM_001204.7(BMPR2):c.2752C>T (p.Gln918Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.1678863,plp,keep
+426007,NM_001204.7(BMPR2):c.2789C>G (p.Ser930Ter),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,nonsense,stable_pathogenic,Pathogenic,6.5821924,plp,keep
+426008,NM_001204.7(BMPR2):c.2945A>G (p.Lys982Arg),BMPR2,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,3.073619,plp,keep
+426018,NM_000020.2(ACVRL1):c.853C>T (p.Leu285Phe),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic/Likely pathogenic,1.4268603,plp,keep
+426019,NM_000020.2(ACVRL1):c.854T>C (p.Leu285Pro),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,1.4268603,plp,keep
+426020,NM_000020.2(ACVRL1):c.936C>G (p.His312Gln),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,1.7936931,plp,keep
+426021,NM_000020.2(ACVRL1):c.950T>C (p.Ile317Thr),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,downgraded,Conflicting classifications of pathogenicity,1.4268603,plp,keep
+426025,NM_000020.2(ACVRL1):c.1142T>C (p.Leu381Pro),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Likely pathogenic,1.2258464,plp,keep
+426034,NM_000020.2(ACVRL1):c.1433C>A (p.Ala478Asp),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,1.7936931,plp,keep
+426036,NM_000020.2(ACVRL1):c.1436G>C (p.Arg479Pro),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,1.2258464,plp,keep
+426037,NM_000020.2(ACVRL1):c.1450C>G (p.Arg484Gly),ACVRL1,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic/Likely pathogenic,1.7936931,plp,keep
+426047,NM_001114753.2(ENG):c.1853G>T (p.Arg618Leu),ENG,Primary pulmonary hypertension,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,-0.78761876,blb,downgrade
+426049,NM_002246.3(KCNK3):c.23C>A (p.Thr8Lys),KCNK3,Primary pulmonary hypertension 4,Pathogenic,no assertion criteria provided,missense,stable_pathogenic,Pathogenic,2.6667697,plp,keep
+458622,NC_000002.11:g.(?_203332222)_(203379722_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.5501566,plp,keep
+458623,NM_001204.7(BMPR2):c.1148del (p.Met383fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+458625,NM_001204.7(BMPR2):c.1276G>A (p.Gly426Arg),BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,3.6382828,plp,upgrade
+458627,NM_001204.7(BMPR2):c.340C>T (p.Arg114Cys),BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.3406055,plp,upgrade
+458628,NM_001204.7(BMPR2):c.621+1G>T,BMPR2,Primary pulmonary hypertension,Likely pathogenic,"criteria provided, single submitter",splice_site,stable_pathogenic,Pathogenic/Likely pathogenic,7.099899,plp,keep
+474316,NM_002246.3(KCNK3):c.100G>A (p.Glu34Lys),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.6667697,plp,upgrade
+474317,NM_002246.3(KCNK3):c.1180G>A (p.Val394Met),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.6667697,plp,upgrade
+474318,NM_002246.3(KCNK3):c.172G>A (p.Gly58Ser),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.1831164,plp,upgrade
+474319,NM_002246.3(KCNK3):c.17T>C (p.Val6Ala),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.653756,plp,upgrade
+517622,NM_001204.6(BMPR2):c.(?_-63)_(76_?)+61del,BMPR2,Idiopathic and/or familial pulmonary arterial hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,-12.043067,blb,downgrade
+522761,NM_001203.3(BMPR1B):c.80C>G (p.Pro27Arg),BMPR1B,Primary pulmonary hypertension 3,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,-7.748557,blb,keep
+528331,NM_001204.7(BMPR2):c.1142_1143dup (p.Tyr382fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+528332,NM_001204.7(BMPR2):c.673C>T (p.Arg225Cys),BMPR2,Primary pulmonary hypertension,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,3.266553,plp,upgrade
+541325,NM_002246.3(KCNK3):c.832A>T (p.Ser278Cys),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.653756,plp,upgrade
+548009,NM_002246.3(KCNK3):c.365T>C (p.Leu122Pro),KCNK3,Primary pulmonary hypertension 4,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,2.653756,plp,keep
+548684,NM_001203.3(BMPR1B):c.547T>C (p.Ser183Pro),BMPR1B,Pulmonary arterial hypertension associated with congenital heart disease,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,0.12511685,empty,needs_review
+548692,NM_001321120.2(TBX4):c.293C>G (p.Pro98Arg),TBX4,Pulmonary arterial hypertension associated with congenital heart disease,Likely pathogenic,"criteria provided, single submitter",missense,stable_pathogenic,Likely pathogenic,0.8944156,plp,keep
+548694,NM_001321120.2(TBX4):c.1115del (p.Pro372fs),TBX4,Pulmonary arterial hypertension associated with congenital heart disease,Uncertain significance,"criteria provided, single submitter",frameshift,upgraded,Pathogenic/Likely pathogenic,1.9657574,plp,upgrade
+548695,NM_001321120.2(TBX4):c.538_547del (p.Pro180fs),TBX4,Pulmonary arterial hypertension associated with congenital heart disease,Likely pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Likely pathogenic,1.5225617,plp,keep
+548697,NM_001321120.2(TBX4):c.670_672del (p.Phe224del),TBX4,Pulmonary arterial hypertension associated with congenital heart disease,Likely pathogenic,"criteria provided, single submitter",inframe_indel,stable_pathogenic,Pathogenic/Likely pathogenic,1.3084292,plp,keep
+568737,NM_001204.7(BMPR2):c.1513dup (p.Met505fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic/Likely pathogenic,6.533624,plp,keep
+575685,NM_002246.3(KCNK3):c.844A>G (p.Thr282Ala),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.6667697,plp,upgrade
+576185,NM_002246.3(KCNK3):c.1169G>A (p.Arg390His),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.653756,plp,upgrade
+578932,NM_002246.3(KCNK3):c.547C>T (p.His183Tyr),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.1831164,plp,upgrade
+580390,NM_002246.3(KCNK3):c.834C>A (p.Ser278Arg),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,4.1831164,plp,upgrade
+580894,NM_002246.3(KCNK3):c.646_651dup (p.Thr216_Gln217dup),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",inframe_indel,stable_vus,Uncertain significance,3.3071303,plp,upgrade
+583625,NC_000002.11:g.(?_203378422)_(203407190_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.359663,plp,keep
+592111,NM_002246.3(KCNK3):c.250_267dup (p.Phe84_Thr89dup),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,no assertion criteria provided,inframe_indel,stable_vus,Uncertain significance,3.3071303,plp,upgrade
+648237,NM_001204.7(BMPR2):c.1662_1663CT[1] (p.Ser555fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.540482,plp,keep
+650617,NM_001204.7(BMPR2):c.2216del (p.Pro739fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,6.4076295,plp,keep
+650998,NM_001753.5(CAV1):c.512G>A (p.Arg171His),CAV1,Primary pulmonary hypertension 3,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,1.5315549,plp,upgrade
+653289,NM_002246.3(KCNK3):c.785C>T (p.Ala262Val),KCNK3,Primary pulmonary hypertension 4,Uncertain significance,"criteria provided, single submitter",missense,stable_vus,Uncertain significance,2.653756,plp,upgrade
+658435,NC_000002.11:g.(?_203378422)_(203395697_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+660143,NC_000002.11:g.(?_203378432)_(203384934_?)del,BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",structural_or_other,stable_pathogenic,Pathogenic,6.763611,plp,keep
+660183,NM_001204.7(BMPR2):c.1536del (p.Lys512fs),BMPR2,Primary pulmonary hypertension,Pathogenic,"criteria provided, single submitter",frameshift,stable_pathogenic,Pathogenic,5.9726195,plp,keep
